@@ -18,7 +18,7 @@ Nunca publicar, ativar cobrança, trocar a voz nem apagar arquivos do usuário s
 ## Onde fica cada coisa
 
 - `projeto/`: motor (`lume.py`, `sistema/`, `ferramentas/`). `templates/`: modelos de um vídeo novo.
-- `videos/`: um vídeo por pasta. Os sete que já vêm são exemplos para estudar, só com código e texto: 24 (`dedo_envelheceu`), 30 (`placa_inquilina`), 33 (`descanso_series`), 41 (`proteina_vagas`), o mais recente (`nota_do_sono`) e dois do Blender (`00_teste_sistema`, `barriga_ronca`). As folhas de quadros deles estão em `referencias/`: olhar antes de animar.
+- `videos/`: um vídeo por pasta. Os sete que já vêm são exemplos para estudar, só com código e texto: 24 (`dedo_envelheceu`), 30 (`placa_inquilina`), 33 (`descanso_series`), 41 (`proteina_vagas`), o mais recente (`nota_do_sono`) e dois do Blender (`00_teste_sistema`, `barriga_ronca`). As folhas de quadros deles estão em `referencias/`: olhar antes de animar. Em `referencias/sistemas_energeticos/` há a cena inteira de um vídeo aprovado feito fora do `lume.py` (seção 3.11 do método).
 - `entregas/`: o que `fecha.sh` entrega. Traz roteiro ou legenda dos vídeos já feitos, para `ja_fiz.py` achar tema repetido; os MP4 não vão para o git.
 - Outros vídeos citados nos documentos (pastas `2026-12_...`, `backups/`, `amostras_...`) ficaram na máquina original: não procurar.
 

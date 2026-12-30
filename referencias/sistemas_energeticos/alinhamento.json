@@ -1,0 +1,647 @@
+[
+ {
+  "texto": "Por que você consegue levantar um peso enorme cinco vezes, mas não consegue correr no máximo por trinta segundos?",
+  "palavras": [
+   {
+    "p": "Por",
+    "ini": 0.05,
+    "fim": 0.159
+   },
+   {
+    "p": "que",
+    "ini": 0.209,
+    "fim": 0.284
+   },
+   {
+    "p": "você",
+    "ini": 0.334,
+    "fim": 0.449
+   },
+   {
+    "p": "consegue",
+    "ini": 0.499,
+    "fim": 0.904
+   },
+   {
+    "p": "levantar",
+    "ini": 0.979,
+    "fim": 1.464
+   },
+   {
+    "p": "um",
+    "ini": 1.479,
+    "fim": 1.554
+   },
+   {
+    "p": "peso",
+    "ini": 1.604,
+    "fim": 1.894
+   },
+   {
+    "p": "enorme",
+    "ini": 1.919,
+    "fim": 2.474
+   },
+   {
+    "p": "cinco",
+    "ini": 2.44,
+    "fim": 2.864
+   },
+   {
+    "p": "vezes,",
+    "ini": 2.914,
+    "fim": 3.734
+   },
+   {
+    "p": "mas",
+    "ini": 3.874,
+    "fim": 4.024
+   },
+   {
+    "p": "não",
+    "ini": 4.049,
+    "fim": 4.199
+   },
+   {
+    "p": "consegue",
+    "ini": 4.224,
+    "fim": 4.654
+   },
+   {
+    "p": "correr",
+    "ini": 4.704,
+    "fim": 4.939
+   },
+   {
+    "p": "no",
+    "ini": 4.979,
+    "fim": 5.079
+   },
+   {
+    "p": "máximo",
+    "ini": 5.129,
+    "fim": 5.554
+   },
+   {
+    "p": "por",
+    "ini": 5.614,
+    "fim": 5.74
+   },
+   {
+    "p": "trinta",
+    "ini": 5.904,
+    "fim": 6.219
+   },
+   {
+    "p": "segundos?",
+    "ini": 6.2,
+    "fim": 6.77
+   }
+  ]
+ },
+ {
+  "texto": "Nos dois movimentos, seus músculos gastam energia. Só que a velocidade desse gasto muda tudo.",
+  "palavras": [
+   {
+    "p": "Nos",
+    "ini": 7.848,
+    "fim": 8.083
+   },
+   {
+    "p": "dois",
+    "ini": 8.133,
+    "fim": 8.3
+   },
+   {
+    "p": "movimentos,",
+    "ini": 8.338,
+    "fim": 8.9
+   },
+   {
+    "p": "seus",
+    "ini": 9.073,
+    "fim": 9.283
+   },
+   {
+    "p": "músculos",
+    "ini": 9.333,
+    "fim": 9.768
+   },
+   {
+    "p": "gastam",
+    "ini": 9.823,
+    "fim": 10.118
+   },
+   {
+    "p": "energia.",
+    "ini": 10.143,
+    "fim": 10.56
+   },
+   {
+    "p": "Só",
+    "ini": 11.07,
+    "fim": 11.218
+   },
+   {
+    "p": "que",
+    "ini": 11.268,
+    "fim": 11.308
+   },
+   {
+    "p": "a",
+    "ini": 11.333,
+    "fim": 11.363
+   },
+   {
+    "p": "velocidade",
+    "ini": 11.383,
+    "fim": 12.093
+   },
+   {
+    "p": "desse",
+    "ini": 12.143,
+    "fim": 12.333
+   },
+   {
+    "p": "gasto",
+    "ini": 12.383,
+    "fim": 12.778
+   },
+   {
+    "p": "muda",
+    "ini": 12.828,
+    "fim": 12.998
+   },
+   {
+    "p": "tudo.",
+    "ini": 13.063,
+    "fim": 13.27
+   }
+  ]
+ },
+ {
+  "texto": "Na arrancada, a fosfocreatina ajuda a repor energia quase instantaneamente. Só que a reserva é pequena.",
+  "palavras": [
+   {
+    "p": "Na",
+    "ini": 13.964,
+    "fim": 14.049
+   },
+   {
+    "p": "arrancada,",
+    "ini": 14.074,
+    "fim": 14.694
+   },
+   {
+    "p": "a",
+    "ini": 14.719,
+    "fim": 14.749
+   },
+   {
+    "p": "fosfocreatina",
+    "ini": 15.247,
+    "fim": 16.104
+   },
+   {
+    "p": "ajuda",
+    "ini": 16.129,
+    "fim": 16.409
+   },
+   {
+    "p": "a",
+    "ini": 16.434,
+    "fim": 16.464
+   },
+   {
+    "p": "repor",
+    "ini": 16.69,
+    "fim": 16.871
+   },
+   {
+    "p": "energia",
+    "ini": 16.909,
+    "fim": 17.35
+   },
+   {
+    "p": "quase",
+    "ini": 17.499,
+    "fim": 17.819
+   },
+   {
+    "p": "instantaneamente.",
+    "ini": 17.844,
+    "fim": 18.62
+   },
+   {
+    "p": "Só",
+    "ini": 19.11,
+    "fim": 19.269
+   },
+   {
+    "p": "que",
+    "ini": 19.319,
+    "fim": 19.369
+   },
+   {
+    "p": "a",
+    "ini": 19.394,
+    "fim": 19.424
+   },
+   {
+    "p": "reserva",
+    "ini": 19.539,
+    "fim": 19.91
+   },
+   {
+    "p": "é",
+    "ini": 19.929,
+    "fim": 19.959
+   },
+   {
+    "p": "pequena.",
+    "ini": 19.98,
+    "fim": 20.33
+   }
+  ]
+ },
+ {
+  "texto": "O músculo também quebra glicose para produzir energia rapidamente. Conforme o esforço continua, fica mais difícil sustentar aquela potência.",
+  "palavras": [
+   {
+    "p": "O",
+    "ini": 21.048,
+    "fim": 21.098
+   },
+   {
+    "p": "músculo",
+    "ini": 21.148,
+    "fim": 21.523
+   },
+   {
+    "p": "também",
+    "ini": 21.573,
+    "fim": 21.853
+   },
+   {
+    "p": "quebra",
+    "ini": 21.915,
+    "fim": 22.198
+   },
+   {
+    "p": "glicose",
+    "ini": 22.263,
+    "fim": 22.853
+   },
+   {
+    "p": "para",
+    "ini": 22.913,
+    "fim": 23.038
+   },
+   {
+    "p": "produzir",
+    "ini": 23.088,
+    "fim": 23.523
+   },
+   {
+    "p": "energia",
+    "ini": 23.548,
+    "fim": 23.903
+   },
+   {
+    "p": "rapidamente.",
+    "ini": 23.953,
+    "fim": 24.55
+   },
+   {
+    "p": "Conforme",
+    "ini": 25.248,
+    "fim": 25.743
+   },
+   {
+    "p": "o",
+    "ini": 25.758,
+    "fim": 25.788
+   },
+   {
+    "p": "esforço",
+    "ini": 25.798,
+    "fim": 26.17
+   },
+   {
+    "p": "continua,",
+    "ini": 26.213,
+    "fim": 26.63
+   },
+   {
+    "p": "fica",
+    "ini": 27.11,
+    "fim": 27.343
+   },
+   {
+    "p": "mais",
+    "ini": 27.393,
+    "fim": 27.568
+   },
+   {
+    "p": "difícil",
+    "ini": 27.618,
+    "fim": 28.088
+   },
+   {
+    "p": "sustentar",
+    "ini": 28.01,
+    "fim": 28.583
+   },
+   {
+    "p": "aquela",
+    "ini": 28.608,
+    "fim": 28.843
+   },
+   {
+    "p": "potência.",
+    "ini": 28.893,
+    "fim": 29.3
+   }
+  ]
+ },
+ {
+  "texto": "Enquanto isso, a produção de energia com oxigênio aumenta sua participação. Ela ajuda a sustentar o esforço por mais tempo.",
+  "palavras": [
+   {
+    "p": "Enquanto",
+    "ini": 30.06,
+    "fim": 30.385
+   },
+   {
+    "p": "isso,",
+    "ini": 30.435,
+    "fim": 31.08
+   },
+   {
+    "p": "a",
+    "ini": 31.105,
+    "fim": 31.135
+   },
+   {
+    "p": "produção",
+    "ini": 31.181,
+    "fim": 31.625
+   },
+   {
+    "p": "de",
+    "ini": 31.65,
+    "fim": 31.7
+   },
+   {
+    "p": "energia",
+    "ini": 31.715,
+    "fim": 32.155
+   },
+   {
+    "p": "com",
+    "ini": 32.205,
+    "fim": 32.31
+   },
+   {
+    "p": "oxigênio",
+    "ini": 32.335,
+    "fim": 32.962
+   },
+   {
+    "p": "aumenta",
+    "ini": 33.035,
+    "fim": 33.495
+   },
+   {
+    "p": "sua",
+    "ini": 33.47,
+    "fim": 33.645
+   },
+   {
+    "p": "participação.",
+    "ini": 33.695,
+    "fim": 34.29
+   },
+   {
+    "p": "Ela",
+    "ini": 34.835,
+    "fim": 34.97
+   },
+   {
+    "p": "ajuda",
+    "ini": 34.995,
+    "fim": 35.285
+   },
+   {
+    "p": "a",
+    "ini": 35.31,
+    "fim": 35.34
+   },
+   {
+    "p": "sustentar",
+    "ini": 35.33,
+    "fim": 35.83
+   },
+   {
+    "p": "o",
+    "ini": 35.855,
+    "fim": 35.885
+   },
+   {
+    "p": "esforço",
+    "ini": 35.88,
+    "fim": 36.315
+   },
+   {
+    "p": "por",
+    "ini": 36.365,
+    "fim": 36.47
+   },
+   {
+    "p": "mais",
+    "ini": 36.52,
+    "fim": 36.72
+   },
+   {
+    "p": "tempo.",
+    "ini": 36.745,
+    "fim": 36.96
+   }
+  ]
+ },
+ {
+  "texto": "No peso, você termina a série e descansa. No sprint, precisa entregar potência sem parar. Por isso, sua velocidade cai.",
+  "palavras": [
+   {
+    "p": "No",
+    "ini": 37.869,
+    "fim": 37.969
+   },
+   {
+    "p": "peso,",
+    "ini": 38.019,
+    "fim": 38.3
+   },
+   {
+    "p": "você",
+    "ini": 38.56,
+    "fim": 38.59
+   },
+   {
+    "p": "termina",
+    "ini": 38.654,
+    "fim": 39.104
+   },
+   {
+    "p": "a",
+    "ini": 39.154,
+    "fim": 39.204
+   },
+   {
+    "p": "série",
+    "ini": 39.18,
+    "fim": 39.544
+   },
+   {
+    "p": "e",
+    "ini": 39.72,
+    "fim": 39.75
+   },
+   {
+    "p": "descansa.",
+    "ini": 39.764,
+    "fim": 40.25
+   },
+   {
+    "p": "No",
+    "ini": 40.874,
+    "fim": 40.974
+   },
+   {
+    "p": "sprint,",
+    "ini": 40.99,
+    "fim": 41.48
+   },
+   {
+    "p": "precisa",
+    "ini": 41.64,
+    "fim": 41.949
+   },
+   {
+    "p": "entregar",
+    "ini": 41.974,
+    "fim": 42.394
+   },
+   {
+    "p": "potência",
+    "ini": 42.444,
+    "fim": 42.914
+   },
+   {
+    "p": "sem",
+    "ini": 42.87,
+    "fim": 43.189
+   },
+   {
+    "p": "parar.",
+    "ini": 43.239,
+    "fim": 43.46
+   },
+   {
+    "p": "Por",
+    "ini": 44.039,
+    "fim": 44.164
+   },
+   {
+    "p": "isso,",
+    "ini": 44.189,
+    "fim": 44.39
+   },
+   {
+    "p": "sua",
+    "ini": 44.64,
+    "fim": 44.709
+   },
+   {
+    "p": "velocidade",
+    "ini": 44.734,
+    "fim": 45.28
+   },
+   {
+    "p": "cai.",
+    "ini": 45.334,
+    "fim": 45.44
+   }
+  ]
+ },
+ {
+  "texto": "Curta o vídeo e siga a Lume para entender mais sobre o corpo.",
+  "palavras": [
+   {
+    "p": "Curta",
+    "ini": 46.39,
+    "fim": 46.67
+   },
+   {
+    "p": "o",
+    "ini": 46.695,
+    "fim": 46.725
+   },
+   {
+    "p": "vídeo",
+    "ini": 46.75,
+    "fim": 47.16
+   },
+   {
+    "p": "e",
+    "ini": 47.185,
+    "fim": 47.245
+   },
+   {
+    "p": "siga",
+    "ini": 47.21,
+    "fim": 47.6
+   },
+   {
+    "p": "a",
+    "ini": 47.63,
+    "fim": 47.66
+   },
+   {
+    "p": "Lume",
+    "ini": 47.705,
+    "fim": 47.995
+   },
+   {
+    "p": "para",
+    "ini": 48.045,
+    "fim": 48.14
+   },
+   {
+    "p": "entender",
+    "ini": 48.165,
+    "fim": 48.57
+   },
+   {
+    "p": "mais",
+    "ini": 48.62,
+    "fim": 48.835
+   },
+   {
+    "p": "sobre",
+    "ini": 48.885,
+    "fim": 49.085
+   },
+   {
+    "p": "o",
+    "ini": 49.11,
+    "fim": 49.14
+   },
+   {
+    "p": "corpo.",
+    "ini": 49.185,
+    "fim": 49.37
+   }
+  ]
+ }
+]

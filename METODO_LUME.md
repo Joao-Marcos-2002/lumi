@@ -151,6 +151,7 @@ Depois da abertura ainda há uma segunda perda. No vídeo 1, a curva foi de 40% 
 | 88, versão 2 | Na cena do ventilador, o termômetro subia logo depois da dica que devia refrescar (29/12/2026) | Medidor na tela só muda com a causa visível antes dele, e nunca piora junto com o conselho. Conferir também o quadro em que a ação seguinte começa |
 | 92, antes de produzir | Pediu mostrar os efeitos na aparência da pessoa, aos poucos, chegando a 100% só no fim do vídeo; sem aumento de mama (29/12/2026) | Mudança visual contínua: definir a porcentagem de cada cena no roteiro e guardar o ponto máximo para o último quadro |
 | 92, na voz | "Cuidado para não deixar a entender que ele parou e depois mostrar ele careca"; mandou gravar só a fala corrigida, não tudo (29/12/2026) | O personagem não aparece enquanto a fala descreve quem fez o contrário dele; a frase que o traz de volta diz de que lado ele está. Correção de fala: gerar só a cena afetada |
+| Sistemas energéticos, v3 | "Excelente vídeo, melhorou muito bem" (29/12/2026). Era um teste feito fora do fluxo; voz Ludo reaproveitada, imagem toda refeita | Seção 3.11 |
 
 ### 3.1 O humor pode ser absurdo; a história e a narração, não
 
@@ -355,6 +356,19 @@ Nada disso é cota: humor, metáfora, close e deformação entram quando servem 
 
 Peças: `ferramentas/cinema_comum.js` (seção 6).
 
+### 3.11 Situação única à vista e revisão de vídeo pronto (sistemas energéticos, aprovado em 29/12/2026)
+
+O dono achou "excelente". Não disse qual parte: o que segue é o que mudou entre o teste e a versão aprovada, para usar quando servir ao tema.
+
+1. **Uma situação com começo, meio e fim mede o vídeo inteiro.** Ali foi um sprint de 30 s: a pergunta, a explicação, a resposta e a piada final são momentos dele.
+2. **Dentro do corpo, a história continua à vista.** Uma janela pequena com a personagem em ação e o cronômetro andando evita que a ciência vire outra cena.
+3. **Um medidor que volta.** A bateria de fosfocreatina esvazia na explicação, recarrega no descanso, acaba no sprint e recarrega no convite. Sem número medido, é esquema: não escrever porcentagem.
+4. **Exercício se mostra com juntas.** Corpo inteiro, de perfil, com quadril, joelho e cotovelo dobrando. Se não dá para reconhecer o movimento sem som, corrigir antes de qualquer enfeite.
+5. **A palavra dispara a ação.** Ela desaba quando a voz diz "cai".
+6. **Conferir a ciência também no desenho herdado.** O teste mostrava 3 ATP por glicose na quebra rápida; o saldo é 2.
+
+**Ao melhorar um vídeo pronto:** guardar as versões anteriores; aproveitar voz, roteiro e tempos; listar o que não se entende; reescrever a imagem dessas partes; uma folha de quadros, uma rodada de correção e o final. Voz nova só se ele pedir.
+
 ## 4. Passo a passo
 
 1. Ler este arquivo e escolher tema, formato, visual, ritmo e som.
@@ -402,6 +416,7 @@ Peças: `ferramentas/cinema_comum.js` (seção 6).
 - **Peças do 56 ao 65** (em `cenas/fonte.js` de cada pasta): folhas de exercício e perna com placa de medição (56); flúor, onda com dentes, rede e escola (57); tartaruga, coelho, guarda de trânsito, carros e paraquedas (58); creme de bigode, mesa de gala e placar (59); dias da semana, carteiras, pódio e confete (60); elástico, gaveta com grades e julgamento (61); celular com ligação, mesa de atendentes e relógio (62); boneco de perfil que agacha com joelho e quadril calculados (`PERF`), joelho, quadril e tênis (63); nariz que incha, frasco de spray, soro, calendário de 30 dias, bula e envelope (64); escada com corrimão (`esc`), alpinista, barraca, vizinha, cachorro, pulmão e bicicleta (65).
 - **Peças do 66 ao 85** (em `cenas/fonte.js` de cada pasta): agachamento de perfil (`PERF`) e rosca de perfil; pedreiros do reino (74); cabine, piloto e mapa de rota (76); palco de namoro e coxa com músculos destacados (77); intestino com porta (78); púlpitos, balança e urna (79); loja, relógios e caixa (80); mesa e cadeira flexora, recepção de hotel (81); palco de mágica (82); rádio (83); sofá de terapia, ovo em corte e frigideira (84); puxada, remada e RH (85). Cenários refeitos que servem de modelo para a seção 3.9: cofre e caixa de banco com pilhas (73), dois quartos em corte com fita métrica (81), mesa de som com medidores e cartas (83), sala do ponto com cartões (85).
 - **Câmera e desenho animado (29/12/2026):** `ferramentas/cinema_comum.js`; juntar com `ferramentas/junta_cine.sh VIDEO` no lugar de `junta.sh`. Tem `amassa` e `batida` (compressão), `salta` (abaixa, estica, cai), `arranca` (recua antes de sair), `arrasto` (inclina ao correr), `sobra` (balanço que continua), `segura` (pausa), `aproxima`, `corte`, `chicote` e `tranco` (câmera), `corridas` e `foco_` (linhas).
+- **Atleta de perfil articulada (29/12/2026):** `ferramentas/pecas_perfil.js`; juntar com `ferramentas/junta_cine.sh VIDEO pecas_perfil`. Tem corrida com cansaço de 0 a 1, levantamento terra, pose livre (largada, queda, deitada), cronômetro, bateria, medidor de ponteiro, janela redonda com a corredora e moléculas (ADP, ATP, fosfocreatina, glicose).
 - **Sons:** `sistema/sons_extra.py` traz tudo de `sons_base` mais igual, certo, pop, halter, sobe, desce, tique, passos, porta, dim, corda, tecla e marimba.
 - **Sons cômicos (29/12/2026):** `sistema/sons_comicos.py` traz tudo de `sons_extra` mais 35 efeitos exagerados, feitos por código: plateia, tosse no silêncio, grito abafado, elástico, apito de queda, balão que foge, suspense de novela, órgão, rufo que não entrega nada, fanfarra murcha, violino triste, buzina de erro, galinha, cabra. Lista, momento de uso e volume sugerido em `amostras_sons/lista.csv`. **O dono ainda não ouviu:** depois da escuta, anotar aqui quais ficam.
   - Usar de 2 a 4 por vídeo, cada um com causa visível na cena. O contraste faz a graça: som enorme para coisa pequena, ou silêncio onde se esperava som.

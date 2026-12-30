@@ -20,3 +20,4 @@
 - [Conselho, dados e continuidade](conselho-dados-continuidade.md) — vídeo 86: quem segue o conselho termina bem; comparação com os dois grupos; em cada troca de cena, onde, quando e por quê
 - [Tema repetido e piada final](tema-repetido-e-piada-final.md) — vídeo 91: buscar em todos os roteiros antes de escolher tema (ja_fiz.py); piada final preparada, nunca de repente
 - [Protagonista e desafio de pausa](protagonista-e-desafio-de-pausa.md) — especial "Essa rep contou?"; protagonista é a atleta do vídeo 41 (rabo de cavalo, faixa branca, camiseta vermelha); v2 sem narração, tela limpa, anatomia real
+- [Sistemas energéticos aprovado](sistemas-energeticos-aprovado.md) — v3 "excelente": refazer vídeo pronto sem voz nova; atleta articulada e uma situação só, visível durante a ciência

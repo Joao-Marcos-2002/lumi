@@ -356,3 +356,13 @@ Copiar o projeto para `_v2` e acrescentar uma cena (`C5B`) no `episodio.json`. A
 - **Número que desce:** deixar o "ANTES" na tela desde o começo da contagem; sem ele, o valor do meio parece um dado solto.
 - **`em("@Mas")` acha o primeiro "mas";** o segundo é `"@Mas#2"`.
 - **Peças em `2026-12_suco_no_espelho/cenas/fonte.js`:** homem que muda, pia com pente e fios, fibras em corte, receptor, vaso por dentro com câmera em viagem, cérebro com hipófise, túneis do testículo com cem luzes, tela dividida entre dois palcos 3D.
+
+## Sistemas energéticos v3, refeito a partir de um teste externo (29/12/2026; aprovado: "excelente")
+
+- **Arquivos:** `referencias/sistemas_energeticos/` (`cena.js`, `sons.py`, `render.mjs`, `monta.sh`). Fora do `lume.py`: sem portões, sem gerar voz. A narração Ludo foi reaproveitada com `atempo=1.08`; o relógio da cena segue a narração original e o render divide por 1,08.
+- **Ideia que amarrou a explicação:** um único sprint de 30 s. O cronômetro e uma janela redonda com a corredora continuam na tela enquanto a câmera está dentro do músculo; a bateria de fosfocreatina volta na resposta e no convite.
+- **Peça nova: `atleta(p)`, pessoa de perfil com quadril, joelho, cotovelo e rabo de cavalo articulados.** Modos `corre` (cansaço de 0 a 1), `terra` (levantamento terra) e `livre` (pés, mãos e quadril por ponto; serve para largada, queda e deitada). Também desenha direto na tela, sem palco.
+- **Já como peça comum:** a atleta, o cronômetro, a bateria, a janela e as moléculas estão em `ferramentas/pecas_perfil.js`, opcional em `junta_cine.sh VIDEO pecas_perfil`.
+- **Só na cena deste vídeo:** estádio com fundo que se repete (`anda`), filamentos que puxam, ADP/ATP e creatina com fosfato que troca de lugar, glicose que quebra em duas, mitocôndria em corte, telão com curvas.
+- **Render em 5 processos com a placa de vídeo:** 1376 quadros em 1080 x 1920 em cerca de 70 s. O script do teste usava `swiftshader` (processador).
+- **Curvas e bateria são esquema, sem escala;** o vídeo não diz porcentagem porque a narração não traz fonte numérica.
