@@ -1,0 +1,287 @@
+{
+ "titulo": "O que a escova tira que a água não tira?",
+ "categoria": "Dentes",
+ "formato": "Comédia de despejo (2D em cenário 3D)",
+ "metodo": 2,
+ "trava": 1,
+ "ritmo": 1.08,
+ "pausa_max": 0.22,
+ "objetivo": "comentario",
+ "motivo_duracao": "Roteiro do dono com três tentativas de despejo, festa e queda; cerca de 48 s avisados a ele antes da voz",
+ "gancho": {
+  "tema": "@Placa",
+  "pergunta": "@aluguel."
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Placa no dente é uma inquilina que nunca pagou aluguel.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "envelope",
+     0,
+     0.35
+    ],
+    [
+     "envelope",
+     0.95,
+     0.35
+    ],
+    [
+     "envelope",
+     1.6,
+     0.35
+    ],
+    [
+     "trovao",
+     "@aluguel.+0.05",
+     0.9
+    ]
+   ],
+   "cauda": 0.35,
+   "frase": true,
+   "leg_y": 1450,
+   "lead": 0.12
+  },
+  {
+   "id": "C2",
+   "texto": "Para despejá-la, mandaram a água.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "porta",
+     0.12,
+     0.4
+    ],
+    [
+     "mergulho",
+     "@água.+0.02",
+     0.5
+    ]
+   ],
+   "cauda": 0.35,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C3",
+   "texto": "A água pediu licença. A placa nem levantou da poltrona.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "toc",
+     "@pediu.",
+     0.45
+    ],
+    [
+     "guarda",
+     "@poltrona.+0.28",
+     0.6
+    ],
+    [
+     "grilo",
+     "@poltrona.+0.5",
+     0.5
+    ]
+   ],
+   "cauda": 1.05,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "licença.": 0.3
+   }
+  },
+  {
+   "id": "C4",
+   "texto": "É que a placa é um biofilme: micróbios presos numa camada grudenta.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "grude",
+     "@grudenta.+0.03",
+     0.8
+    ]
+   ],
+   "cauda": 0.4,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C5",
+   "texto": "Num estudo com doze pessoas, bochechos antes da escovação removeram menos de cinco por cento da placa. Bochechar não basta: é preciso esfregar.",
+   "afirmacoes": [
+    "A2",
+    "A3"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "gargarejo",
+     "@bochechos",
+     0.3
+    ],
+    [
+     "plim",
+     "@placa.+0.05",
+     0.5
+    ],
+    [
+     "coro",
+     "@esfregar.+0.05",
+     0.6
+    ]
+   ],
+   "cauda": 0.45,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "placa.": 0.35
+   }
+  },
+  {
+   "id": "C6",
+   "texto": "A escova esfrega a superfície, mas as cerdas não alcançam bem entre os dentes.",
+   "afirmacoes": [
+    "A4"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "escovada",
+     "@esfrega.",
+     0.4
+    ],
+    [
+     "entala",
+     "@dentes.+0.03",
+     0.6
+    ]
+   ],
+   "cauda": 0.4,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C7",
+   "texto": "Então o fio dental vai atrás da placa nesse cantinho.",
+   "afirmacoes": [
+    "A5"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "corda",
+     "@fio",
+     0.4
+    ],
+    [
+     "pop",
+     "@cantinho.+0.05",
+     0.8
+    ],
+    [
+     "vira",
+     "@cantinho.+0.35",
+     0.5
+    ],
+    [
+     "festa",
+     "@cantinho.+0.72",
+     0.95
+    ],
+    [
+     "lingua",
+     "@cantinho.+1.35",
+     0.35
+    ]
+   ],
+   "cauda": 2.1,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C8",
+   "texto": "Aí o fio tirou férias, e todo o trabalho foi em vão.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "plim",
+     "@tirou",
+     0.2
+    ],
+    [
+     "plim",
+     "@todo",
+     0.2
+    ],
+    [
+     "plim",
+     "@trabalho",
+     0.2
+    ],
+    [
+     "risco",
+     "@vão.+0.02",
+     0.6
+    ],
+    [
+     "lingua",
+     "@vão.+0.62",
+     0.9
+    ]
+   ],
+   "cauda": 1.6,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C9",
+   "texto": "E o seu: trabalha ou está de férias?",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "plim",
+     "@férias?.-0.05",
+     0.22
+    ],
+    [
+     "vira",
+     "@férias?.+0.12",
+     0.5
+    ],
+    [
+     "envelope",
+     "@férias?.+0.25",
+     0.5
+    ],
+    [
+     "trovao",
+     "@férias?.+0.85",
+     0.8
+    ]
+   ],
+   "cauda": 1.05,
+   "frase": true,
+   "leg_y": 1450
+  }
+ ],
+ "titulo_na_cena": "ALUGUEL ATRASADO"
+}

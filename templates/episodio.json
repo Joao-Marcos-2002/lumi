@@ -1,0 +1,68 @@
+{
+ "titulo": "PREENCHER",
+ "categoria": "PREENCHER",
+ "formato": "PREENCHER",
+ "metodo": 2,
+ "objetivo": "PREENCHER comentario, compartilhamento ou salvamento",
+ "motivo_duracao": "",
+ "gancho": {
+  "tema": "@PREENCHER",
+  "pergunta": "@PREENCHER.",
+  "divida": null
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "PREENCHER como aparece na tela.",
+   "fala": "PREENCHER como é dito.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {
+    "PREENCHER": "amarelo"
+   },
+   "titulos": [
+    [
+     "TÍTULO CURTO",
+     0,
+     2.2,
+     "amarelo"
+    ]
+   ],
+   "sons": [
+    [
+     "pop",
+     "@PREENCHER",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "C9",
+   "texto": "PREENCHER pergunta do tema?",
+   "fala": "PREENCHER pergunta do tema?",
+   "sem_fato": true,
+   "destaques": {
+    "PREENCHER": "amarelo"
+   },
+   "titulos": [
+    [
+     "PERGUNTA CURTA?",
+     0.2,
+     "fim",
+     "amarelo",
+     335
+    ]
+   ],
+   "sons": [
+    [
+     "pop",
+     0.2,
+     0.4
+    ]
+   ],
+   "lead": 0.15,
+   "cauda": 0.6
+  }
+ ]
+}

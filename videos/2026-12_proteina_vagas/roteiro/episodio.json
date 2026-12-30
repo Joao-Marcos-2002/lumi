@@ -1,0 +1,239 @@
+{
+ "titulo": "Quanta proteína o músculo usa por dia?",
+ "categoria": "Comida e treino",
+ "formato": "Processo seletivo de obra (2D em cenário 3D)",
+ "metodo": 2,
+ "trava": 1,
+ "ritmo": 1.08,
+ "pausa_max": 0.22,
+ "objetivo": "comentario",
+ "motivo_duracao": "Cortar tiraria o limite medido ou a tradução para o prato",
+ "gancho": {
+  "tema": "@Proteína",
+  "pergunta": "@músculo."
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Proteína demais faz fila na porta do seu músculo.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "murmurio",
+     "@fila",
+     0.4
+    ],
+    [
+     "porta",
+     "@porta",
+     0.4
+    ]
+   ],
+   "cauda": 0.45,
+   "frase": true,
+   "leg_y": 1450,
+   "lead": 0.12
+  },
+  {
+   "id": "C2",
+   "texto": "Quando você treina, ele abre vagas para crescer. E só contrata proteína.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "halter",
+     "@treina,",
+     0.45
+    ],
+    [
+     "martelo",
+     "@vagas",
+     0.45
+    ],
+    [
+     "carimbo",
+     "@proteína.-0.05",
+     0.45
+    ]
+   ],
+   "cauda": 0.55,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "crescer.": 0.3
+   }
+  },
+  {
+   "id": "C3",
+   "texto": "O frango chega, o ovo chega, o feijão chega com a família inteira. Todos contratados.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "cacareja",
+     "@frango",
+     0.4
+    ],
+    [
+     "pop",
+     "@ovo",
+     0.4
+    ],
+    [
+     "graos",
+     "@feijão+0.3",
+     0.45
+    ],
+    [
+     "carimbo",
+     "@contratados.-0.05",
+     0.5
+    ]
+   ],
+   "cauda": 0.7,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "inteira.": 0.3
+   }
+  },
+  {
+   "id": "C4",
+   "texto": "Só que te disseram que quanto mais, melhor. Você manda mais três frangos e um pote de whey.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "cacareja",
+     "@três",
+     0.45
+    ],
+    [
+     "pote",
+     "@whey.-0.05",
+     0.55
+    ]
+   ],
+   "cauda": 0.7,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "melhor.": 0.3
+   }
+  },
+  {
+   "id": "C5",
+   "texto": "Juntando quarenta e nove estudos, os ganhos de quem treinava pararam de aumentar perto de um vírgula seis gramas por quilo de peso, por dia.",
+   "afirmacoes": [
+    "A2"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "sobe",
+     "@ganhos",
+     0.4
+    ],
+    [
+     "trava",
+     "@pararam",
+     0.5
+    ]
+   ],
+   "cauda": 0.6,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C6",
+   "texto": "Para quem pesa setenta quilos, dá cento e doze gramas de proteína. Cem gramas de frango grelhado têm trinta e dois. Cem de feijão cozido, cinco.",
+   "afirmacoes": [
+    "A3"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "balanca",
+     "@setenta",
+     0.4
+    ],
+    [
+     "certo",
+     "@cento",
+     0.4
+    ],
+    [
+     "pop",
+     "@trinta",
+     0.35
+    ],
+    [
+     "pop",
+     "@cinco.-0.05",
+     0.35
+    ]
+   ],
+   "cauda": 0.7,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "proteína.": 0.3,
+    "dois.": 0.25
+   }
+  },
+  {
+   "id": "C7",
+   "texto": "Daí para cima, as vagas acabaram. O pote de whey ficou na calçada, com o currículo na mão.",
+   "afirmacoes": [
+    "A4"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "porta",
+     "@acabaram.-0.05",
+     0.55
+    ],
+    [
+     "vento",
+     "@calçada,",
+     0.4
+    ]
+   ],
+   "cauda": 1.2,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "acabaram.": 0.35
+   }
+  },
+  {
+   "id": "C8",
+   "texto": "E você, já fez essa conta?",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "balanca",
+     "@conta?.",
+     0.35
+    ]
+   ],
+   "cauda": 0.8,
+   "frase": true,
+   "leg_y": 1450
+  }
+ ],
+ "titulo_na_cena": "HÁ VAGAS"
+}

@@ -1,0 +1,727 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Proteína demais faz fila na porta do seu músculo.",
+   "fala": "Proteína demais faz fila na porta do seu músculo."
+  },
+  "dur": 3.7,
+  "palavras": [
+   {
+    "p": "Proteína",
+    "ini": 0.18,
+    "fim": 0.75
+   },
+   {
+    "p": "demais",
+    "ini": 0.814,
+    "fim": 1.276
+   },
+   {
+    "p": "faz",
+    "ini": 1.465,
+    "fim": 1.669
+   },
+   {
+    "p": "fila",
+    "ini": 1.739,
+    "fim": 2.02
+   },
+   {
+    "p": "na",
+    "ini": 2.045,
+    "fim": 2.145
+   },
+   {
+    "p": "porta",
+    "ini": 2.195,
+    "fim": 2.495
+   },
+   {
+    "p": "do",
+    "ini": 2.52,
+    "fim": 2.565
+   },
+   {
+    "p": "seu",
+    "ini": 2.54,
+    "fim": 2.755
+   },
+   {
+    "p": "músculo.",
+    "ini": 2.785,
+    "fim": 3.101
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Quando você treina, ele abre vagas para crescer. E só contrata proteína.",
+   "fala": "Quando você treina, ele abre vagas para crescer. E só contrata proteína."
+  },
+  "dur": 5.4333,
+  "palavras": [
+   {
+    "p": "Quando",
+    "ini": 0.14,
+    "fim": 0.296
+   },
+   {
+    "p": "você",
+    "ini": 0.311,
+    "fim": 0.513
+   },
+   {
+    "p": "treina,",
+    "ini": 0.553,
+    "fim": 0.84
+   },
+   {
+    "p": "ele",
+    "ini": 1.1,
+    "fim": 1.293
+   },
+   {
+    "p": "abre",
+    "ini": 1.343,
+    "fim": 1.568
+   },
+   {
+    "p": "vagas",
+    "ini": 1.621,
+    "fim": 2.086
+   },
+   {
+    "p": "para",
+    "ini": 2.133,
+    "fim": 2.291
+   },
+   {
+    "p": "crescer.",
+    "ini": 2.316,
+    "fim": 2.73
+   },
+   {
+    "p": "E",
+    "ini": 3.328,
+    "fim": 3.391
+   },
+   {
+    "p": "só",
+    "ini": 3.348,
+    "fim": 3.651
+   },
+   {
+    "p": "contrata",
+    "ini": 3.693,
+    "fim": 4.153
+   },
+   {
+    "p": "proteína.",
+    "ini": 4.203,
+    "fim": 4.75
+   }
+  ]
+ },
+ "C3": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "O frango chega, o ovo chega, o feijão chega com a família inteira. Todos contratados.",
+   "fala": "O frango chega, o ovo chega, o feijão chega com a família inteira. Todos contratados."
+  },
+  "dur": 7.3,
+  "palavras": [
+   {
+    "p": "O",
+    "ini": 0.16,
+    "fim": 0.221
+   },
+   {
+    "p": "frango",
+    "ini": 0.33,
+    "fim": 0.661
+   },
+   {
+    "p": "chega,",
+    "ini": 0.751,
+    "fim": 1.047
+   },
+   {
+    "p": "o",
+    "ini": 1.411,
+    "fim": 1.441
+   },
+   {
+    "p": "ovo",
+    "ini": 1.461,
+    "fim": 1.651
+   },
+   {
+    "p": "chega,",
+    "ini": 1.741,
+    "fim": 2.007
+   },
+   {
+    "p": "o",
+    "ini": 2.301,
+    "fim": 2.331
+   },
+   {
+    "p": "feijão",
+    "ini": 2.376,
+    "fim": 2.736
+   },
+   {
+    "p": "chega",
+    "ini": 2.811,
+    "fim": 3.101
+   },
+   {
+    "p": "com",
+    "ini": 3.156,
+    "fim": 3.296
+   },
+   {
+    "p": "a",
+    "ini": 3.321,
+    "fim": 3.351
+   },
+   {
+    "p": "família",
+    "ini": 3.426,
+    "fim": 3.801
+   },
+   {
+    "p": "inteira.",
+    "ini": 3.826,
+    "fim": 4.277
+   },
+   {
+    "p": "Todos",
+    "ini": 4.981,
+    "fim": 5.505
+   },
+   {
+    "p": "contratados.",
+    "ini": 5.551,
+    "fim": 6.467
+   }
+  ]
+ },
+ "C4": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Só que te disseram que quanto mais, melhor. Você manda mais três frangos e um pote de whey.",
+   "fala": "Só que te disseram que quanto mais, melhor. Você manda mais três frangos e um pote de whey."
+  },
+  "dur": 7.0333,
+  "palavras": [
+   {
+    "p": "Só",
+    "ini": 0.16,
+    "fim": 0.311
+   },
+   {
+    "p": "que",
+    "ini": 0.381,
+    "fim": 0.451
+   },
+   {
+    "p": "te",
+    "ini": 0.505,
+    "fim": 0.555
+   },
+   {
+    "p": "disseram",
+    "ini": 0.6,
+    "fim": 1.066
+   },
+   {
+    "p": "que",
+    "ini": 1.126,
+    "fim": 1.185
+   },
+   {
+    "p": "quanto",
+    "ini": 1.24,
+    "fim": 1.49
+   },
+   {
+    "p": "mais,",
+    "ini": 1.54,
+    "fim": 1.88
+   },
+   {
+    "p": "melhor.",
+    "ini": 1.93,
+    "fim": 2.251
+   },
+   {
+    "p": "Você",
+    "ini": 2.851,
+    "fim": 3.055
+   },
+   {
+    "p": "manda",
+    "ini": 3.121,
+    "fim": 3.431
+   },
+   {
+    "p": "mais",
+    "ini": 3.666,
+    "fim": 4.122
+   },
+   {
+    "p": "três",
+    "ini": 4.175,
+    "fim": 4.501
+   },
+   {
+    "p": "frangos",
+    "ini": 4.576,
+    "fim": 5.026
+   },
+   {
+    "p": "e",
+    "ini": 5.27,
+    "fim": 5.3
+   },
+   {
+    "p": "um",
+    "ini": 5.326,
+    "fim": 5.465
+   },
+   {
+    "p": "pote",
+    "ini": 5.521,
+    "fim": 5.835
+   },
+   {
+    "p": "de",
+    "ini": 5.88,
+    "fim": 5.975
+   },
+   {
+    "p": "whey.",
+    "ini": 6.026,
+    "fim": 6.186
+   }
+  ]
+ },
+ "C5": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Juntando quarenta e nove estudos, os ganhos de quem treinava pararam de aumentar perto de um vírgula seis gramas por quilo de peso, por dia.",
+   "fala": "Juntando quarenta e nove estudos, os ganhos de quem treinava pararam de aumentar perto de um vírgula seis gramas por quilo de peso, por dia."
+  },
+  "dur": 9.3667,
+  "palavras": [
+   {
+    "p": "Juntando",
+    "ini": 0.16,
+    "fim": 0.698
+   },
+   {
+    "p": "quarenta",
+    "ini": 0.78,
+    "fim": 1.31
+   },
+   {
+    "p": "e",
+    "ini": 1.36,
+    "fim": 1.39
+   },
+   {
+    "p": "nove",
+    "ini": 1.435,
+    "fim": 1.855
+   },
+   {
+    "p": "estudos,",
+    "ini": 1.88,
+    "fim": 2.64
+   },
+   {
+    "p": "os",
+    "ini": 2.695,
+    "fim": 2.825
+   },
+   {
+    "p": "ganhos",
+    "ini": 2.875,
+    "fim": 3.179
+   },
+   {
+    "p": "de",
+    "ini": 3.204,
+    "fim": 3.254
+   },
+   {
+    "p": "quem",
+    "ini": 3.304,
+    "fim": 3.428
+   },
+   {
+    "p": "treinava",
+    "ini": 3.46,
+    "fim": 3.978
+   },
+   {
+    "p": "pararam",
+    "ini": 4.029,
+    "fim": 4.472
+   },
+   {
+    "p": "de",
+    "ini": 4.505,
+    "fim": 4.555
+   },
+   {
+    "p": "aumentar",
+    "ini": 4.58,
+    "fim": 4.958
+   },
+   {
+    "p": "perto",
+    "ini": 5.015,
+    "fim": 5.364
+   },
+   {
+    "p": "de",
+    "ini": 5.42,
+    "fim": 5.47
+   },
+   {
+    "p": "um",
+    "ini": 5.495,
+    "fim": 5.584
+   },
+   {
+    "p": "vírgula",
+    "ini": 5.64,
+    "fim": 6.035
+   },
+   {
+    "p": "seis",
+    "ini": 5.978,
+    "fim": 6.425
+   },
+   {
+    "p": "gramas",
+    "ini": 6.475,
+    "fim": 6.858
+   },
+   {
+    "p": "por",
+    "ini": 6.983,
+    "fim": 7.135
+   },
+   {
+    "p": "quilo",
+    "ini": 7.195,
+    "fim": 7.444
+   },
+   {
+    "p": "de",
+    "ini": 7.5,
+    "fim": 7.55
+   },
+   {
+    "p": "peso,",
+    "ini": 7.625,
+    "fim": 7.893
+   },
+   {
+    "p": "por",
+    "ini": 8.14,
+    "fim": 8.29
+   },
+   {
+    "p": "dia.",
+    "ini": 8.364,
+    "fim": 8.593
+   }
+  ]
+ },
+ "C6": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Para quem pesa setenta quilos, dá cento e doze gramas de proteína. Cem gramas de frango grelhado têm trinta e dois. Cem de feijão cozido, cinco.",
+   "fala": "Para quem pesa setenta quilos, dá cento e doze gramas de proteína. Cem gramas de frango grelhado têm trinta e dois. Cem de feijão cozido, cinco."
+  },
+  "dur": 10.7667,
+  "palavras": [
+   {
+    "p": "Para",
+    "ini": 0.149,
+    "fim": 0.276
+   },
+   {
+    "p": "quem",
+    "ini": 0.313,
+    "fim": 0.459
+   },
+   {
+    "p": "pesa",
+    "ini": 0.503,
+    "fim": 0.739
+   },
+   {
+    "p": "setenta",
+    "ini": 0.72,
+    "fim": 1.119
+   },
+   {
+    "p": "quilos,",
+    "ini": 1.148,
+    "fim": 1.5
+   },
+   {
+    "p": "dá",
+    "ini": 1.804,
+    "fim": 1.941
+   },
+   {
+    "p": "cento",
+    "ini": 1.91,
+    "fim": 2.448
+   },
+   {
+    "p": "e",
+    "ini": 2.484,
+    "fim": 2.523
+   },
+   {
+    "p": "doze",
+    "ini": 2.573,
+    "fim": 2.874
+   },
+   {
+    "p": "gramas",
+    "ini": 2.928,
+    "fim": 3.226
+   },
+   {
+    "p": "de",
+    "ini": 3.251,
+    "fim": 3.29
+   },
+   {
+    "p": "proteína.",
+    "ini": 3.339,
+    "fim": 3.82
+   },
+   {
+    "p": "Cem",
+    "ini": 4.36,
+    "fim": 4.701
+   },
+   {
+    "p": "gramas",
+    "ini": 4.761,
+    "fim": 5.124
+   },
+   {
+    "p": "de",
+    "ini": 5.149,
+    "fim": 5.199
+   },
+   {
+    "p": "frango",
+    "ini": 5.292,
+    "fim": 5.624
+   },
+   {
+    "p": "grelhado",
+    "ini": 5.678,
+    "fim": 6.15
+   },
+   {
+    "p": "têm",
+    "ini": 6.291,
+    "fim": 6.463
+   },
+   {
+    "p": "trinta",
+    "ini": 6.521,
+    "fim": 6.834
+   },
+   {
+    "p": "e",
+    "ini": 6.859,
+    "fim": 6.889
+   },
+   {
+    "p": "dois.",
+    "ini": 6.925,
+    "fim": 7.255
+   },
+   {
+    "p": "Cem",
+    "ini": 7.941,
+    "fim": 8.172
+   },
+   {
+    "p": "de",
+    "ini": 8.204,
+    "fim": 8.264
+   },
+   {
+    "p": "feijão",
+    "ini": 8.314,
+    "fim": 8.638
+   },
+   {
+    "p": "cozido,",
+    "ini": 8.684,
+    "fim": 9.185
+   },
+   {
+    "p": "cinco.",
+    "ini": 9.435,
+    "fim": 9.915
+   }
+  ]
+ },
+ "C7": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Daí para cima, as vagas acabaram. O pote de whey ficou na calçada, com o currículo na mão.",
+   "fala": "Daí para cima, as vagas acabaram. O pote de whey ficou na calçada, com o currículo na mão."
+  },
+  "dur": 7.4,
+  "palavras": [
+   {
+    "p": "Daí",
+    "ini": 0.16,
+    "fim": 0.355
+   },
+   {
+    "p": "para",
+    "ini": 0.392,
+    "fim": 0.535
+   },
+   {
+    "p": "cima,",
+    "ini": 0.492,
+    "fim": 0.902
+   },
+   {
+    "p": "as",
+    "ini": 1.17,
+    "fim": 1.27
+   },
+   {
+    "p": "vagas",
+    "ini": 1.325,
+    "fim": 1.64
+   },
+   {
+    "p": "acabaram.",
+    "ini": 1.665,
+    "fim": 2.172
+   },
+   {
+    "p": "O",
+    "ini": 2.81,
+    "fim": 2.86
+   },
+   {
+    "p": "pote",
+    "ini": 2.925,
+    "fim": 3.212
+   },
+   {
+    "p": "de",
+    "ini": 3.245,
+    "fim": 3.3
+   },
+   {
+    "p": "whey",
+    "ini": 3.39,
+    "fim": 3.572
+   },
+   {
+    "p": "ficou",
+    "ini": 3.75,
+    "fim": 4.06
+   },
+   {
+    "p": "na",
+    "ini": 4.085,
+    "fim": 4.175
+   },
+   {
+    "p": "calçada,",
+    "ini": 4.225,
+    "fim": 4.885
+   },
+   {
+    "p": "com",
+    "ini": 4.967,
+    "fim": 5.12
+   },
+   {
+    "p": "o",
+    "ini": 5.145,
+    "fim": 5.175
+   },
+   {
+    "p": "currículo",
+    "ini": 5.22,
+    "fim": 5.71
+   },
+   {
+    "p": "na",
+    "ini": 5.735,
+    "fim": 5.835
+   },
+   {
+    "p": "mão.",
+    "ini": 5.885,
+    "fim": 6.062
+   }
+  ]
+ },
+ "C8": {
+  "chave": {
+   "origem": "2026-12_proteina_vagas_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "E você, já fez essa conta?",
+   "fala": "E você, já fez essa conta?"
+  },
+  "dur": 2.8,
+  "palavras": [
+   {
+    "p": "E",
+    "ini": 0.16,
+    "fim": 0.199
+   },
+   {
+    "p": "você,",
+    "ini": 0.24,
+    "fim": 0.596
+   },
+   {
+    "p": "já",
+    "ini": 0.907,
+    "fim": 1.047
+   },
+   {
+    "p": "fez",
+    "ini": 1.109,
+    "fim": 1.279
+   },
+   {
+    "p": "essa",
+    "ini": 1.304,
+    "fim": 1.492
+   },
+   {
+    "p": "conta?",
+    "ini": 1.539,
+    "fim": 1.856
+   }
+  ]
+ }
+}

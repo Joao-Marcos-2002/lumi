@@ -1,0 +1,270 @@
+{
+ "titulo": "O dedo que envelheceu: por que ele enruga na água?",
+ "categoria": "Dúvidas populares",
+ "formato": "Percepção errada (drama 2D em cenário 3D)",
+ "metodo": 2,
+ "ritmo": 1.1,
+ "pausa_max": 0.22,
+ "objetivo": "comentario",
+ "motivo_duracao": "O drama do dedo tem gritos e silêncios entre as frases, cerca de 5 s; a fala tem cerca de 90 palavras",
+ "gancho": {
+  "tema": "@dedo",
+  "pergunta": "@anos."
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Meia hora de piscina, e este dedo envelheceu setenta anos.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "abre",
+     0,
+     1.1
+    ],
+    [
+     "agua",
+     0,
+     0.35
+    ],
+    [
+     "contador",
+     0,
+     0.55
+    ],
+    [
+     "trovao",
+     "@anos.+0.02",
+     1.3
+    ]
+   ],
+   "lead": 0.12,
+   "cauda": 0.55,
+   "frase": true,
+   "leg_y": 1520
+  },
+  {
+   "id": "C2",
+   "texto": "Ele recebeu a notícia com maturidade.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "papel",
+     "@Ele",
+     0.4
+    ],
+    [
+     "corrida",
+     "@maturidade.+0.1",
+     1.2
+    ],
+    [
+     "grito_corre",
+     "@maturidade.+0.12",
+     1.7
+    ],
+    [
+     "escorrega",
+     "@maturidade.+1.02",
+     0.9
+    ],
+    [
+     "mergulho",
+     "@maturidade.+1.42",
+     1.7
+    ]
+   ],
+   "cauda": 2.0,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C3",
+   "texto": "Fez um testamento e deixou o anel para o dedo vizinho.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "caneta",
+     "@testamento",
+     0.45
+    ],
+    [
+     "brilho",
+     "@anel",
+     0.55
+    ]
+   ],
+   "cauda": 0.3,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C4",
+   "texto": "O vizinho também estava velho.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "chicote",
+     0,
+     0.6
+    ],
+    [
+     "trovao",
+     "@velho.+0.05",
+     1.2
+    ]
+   ],
+   "cauda": 0.75,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C5",
+   "texto": "Os dez se reuniram para a despedida. O polegar falou da juventude: hoje de manhã.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "sino",
+     0,
+     0.7
+    ],
+    [
+     "microfonia",
+     "@O-0.12",
+     0.7
+    ],
+    [
+     "escorregador",
+     "@hoje",
+     0.55
+    ],
+    [
+     "grito_alegre",
+     "@manhã.+0.04",
+     1.4
+    ]
+   ],
+   "pausas": {
+    "despedida.": 0.35
+   },
+   "cauda": 0.85,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C6",
+   "texto": "Só que ninguém ali envelheceu. Na água, um nervo manda os vasos apertarem.",
+   "afirmacoes": [
+    "A2"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "zip",
+     0,
+     0.6
+    ],
+    [
+     "choque",
+     "@nervo",
+     0.5
+    ],
+    [
+     "aperto",
+     "@apertarem-0.05",
+     0.55
+    ]
+   ],
+   "cauda": 0.15,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C7",
+   "texto": "A ponta do dedo murcha por dentro, e a pele sobra.",
+   "afirmacoes": [
+    "A3"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "murcha",
+     "@murcha",
+     0.55
+    ],
+    [
+     "dobra",
+     "@sobra.",
+     0.6
+    ]
+   ],
+   "cauda": 0.35,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C8",
+   "texto": "Vinte minutos na toalha, e ele voltou ao normal. O anel nunca foi devolvido.",
+   "afirmacoes": [
+    "A4"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "coro",
+     "@voltou",
+     0.5
+    ],
+    [
+     "brilho",
+     "@anel+0.35",
+     0.5
+    ],
+    [
+     "panela",
+     "@devolvido.+0.1",
+     1.2
+    ]
+   ],
+   "pausas": {
+    "normal.": 0.45
+   },
+   "cauda": 0.85,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C9",
+   "texto": "Qual dedo seu enruga primeiro?",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "pato",
+     "@primeiro?.+0.05",
+     1.3
+    ]
+   ],
+   "cauda": 0.75,
+   "frase": true,
+   "leg_y": 1450
+  }
+ ],
+ "titulo_na_cena": "IDADE DO DEDO"
+}

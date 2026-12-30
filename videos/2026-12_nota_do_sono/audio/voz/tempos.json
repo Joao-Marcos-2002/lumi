@@ -1,0 +1,522 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Ele acordou ótimo. Aí o relógio deu nota três para o sono dele.",
+   "fala": "Ele acordou ótimo. Aí o relógio deu nota três para o sono dele."
+  },
+  "dur": 4.7,
+  "palavras": [
+   {
+    "p": "Ele",
+    "ini": 0.14,
+    "fim": 0.34
+   },
+   {
+    "p": "acordou",
+    "ini": 0.365,
+    "fim": 0.79
+   },
+   {
+    "p": "ótimo.",
+    "ini": 0.84,
+    "fim": 1.36
+   },
+   {
+    "p": "Aí",
+    "ini": 1.701,
+    "fim": 1.79
+   },
+   {
+    "p": "o",
+    "ini": 1.811,
+    "fim": 1.841
+   },
+   {
+    "p": "relógio",
+    "ini": 1.89,
+    "fim": 2.375
+   },
+   {
+    "p": "deu",
+    "ini": 2.425,
+    "fim": 2.59
+   },
+   {
+    "p": "nota",
+    "ini": 2.64,
+    "fim": 2.961
+   },
+   {
+    "p": "três",
+    "ini": 3.115,
+    "fim": 3.527
+   },
+   {
+    "p": "para",
+    "ini": 3.59,
+    "fim": 3.735
+   },
+   {
+    "p": "o",
+    "ini": 3.76,
+    "fim": 3.79
+   },
+   {
+    "p": "sono",
+    "ini": 3.78,
+    "fim": 4.085
+   },
+   {
+    "p": "dele.",
+    "ini": 4.125,
+    "fim": 4.341
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Pronto: olheira, bocejo e café duplo. O cansaço veio depois da nota.",
+   "fala": "Pronto: olheira, bocejo e café duplo. O cansaço veio depois da nota."
+  },
+  "dur": 5.3,
+  "palavras": [
+   {
+    "p": "Pronto:",
+    "ini": 0.16,
+    "fim": 0.449
+   },
+   {
+    "p": "olheira,",
+    "ini": 0.474,
+    "fim": 0.948
+   },
+   {
+    "p": "bocejo",
+    "ini": 1.191,
+    "fim": 1.794
+   },
+   {
+    "p": "e",
+    "ini": 1.893,
+    "fim": 2.016
+   },
+   {
+    "p": "café",
+    "ini": 2.069,
+    "fim": 2.435
+   },
+   {
+    "p": "duplo.",
+    "ini": 2.494,
+    "fim": 2.793
+   },
+   {
+    "p": "O",
+    "ini": 3.121,
+    "fim": 3.164
+   },
+   {
+    "p": "cansaço",
+    "ini": 3.224,
+    "fim": 3.761
+   },
+   {
+    "p": "veio",
+    "ini": 3.811,
+    "fim": 3.995
+   },
+   {
+    "p": "depois",
+    "ini": 4.026,
+    "fim": 4.44
+   },
+   {
+    "p": "da",
+    "ini": 4.465,
+    "fim": 4.565
+   },
+   {
+    "p": "nota.",
+    "ini": 4.59,
+    "fim": 4.883
+   }
+  ]
+ },
+ "C3": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Cientistas fizeram isso de propósito: deram notas falsas a sessenta e três pessoas com insônia.",
+   "fala": "Cientistas fizeram isso de propósito: deram notas falsas a sessenta e três pessoas com insônia."
+  },
+  "dur": 6.8333,
+  "palavras": [
+   {
+    "p": "Cientistas",
+    "ini": 0.15,
+    "fim": 0.824
+   },
+   {
+    "p": "fizeram",
+    "ini": 0.874,
+    "fim": 1.251
+   },
+   {
+    "p": "isso",
+    "ini": 1.301,
+    "fim": 1.541
+   },
+   {
+    "p": "de",
+    "ini": 1.591,
+    "fim": 1.639
+   },
+   {
+    "p": "propósito:",
+    "ini": 1.691,
+    "fim": 2.506
+   },
+   {
+    "p": "deram",
+    "ini": 2.616,
+    "fim": 2.931
+   },
+   {
+    "p": "notas",
+    "ini": 2.956,
+    "fim": 3.371
+   },
+   {
+    "p": "falsas",
+    "ini": 3.451,
+    "fim": 3.991
+   },
+   {
+    "p": "a",
+    "ini": 4.114,
+    "fim": 4.176
+   },
+   {
+    "p": "sessenta",
+    "ini": 4.14,
+    "fim": 4.809
+   },
+   {
+    "p": "e",
+    "ini": 4.859,
+    "fim": 4.889
+   },
+   {
+    "p": "três",
+    "ini": 4.941,
+    "fim": 5.176
+   },
+   {
+    "p": "pessoas",
+    "ini": 5.226,
+    "fim": 5.816
+   },
+   {
+    "p": "com",
+    "ini": 5.869,
+    "fim": 6.006
+   },
+   {
+    "p": "insônia.",
+    "ini": 6.031,
+    "fim": 6.5
+   }
+  ]
+ },
+ "C4": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "À noite, quem recebeu nota ruim se sentia mais cansado do que quem recebeu nota boa. Num teste de atenção, deu empate.",
+   "fala": "À noite, quem recebeu nota ruim se sentia mais cansado do que quem recebeu nota boa. Num teste de atenção, deu empate."
+  },
+  "dur": 7.7,
+  "palavras": [
+   {
+    "p": "À",
+    "ini": 0.16,
+    "fim": 0.254
+   },
+   {
+    "p": "noite,",
+    "ini": 0.304,
+    "fim": 0.606
+   },
+   {
+    "p": "quem",
+    "ini": 0.832,
+    "fim": 0.974
+   },
+   {
+    "p": "recebeu",
+    "ini": 1.0,
+    "fim": 1.398
+   },
+   {
+    "p": "nota",
+    "ini": 1.43,
+    "fim": 1.694
+   },
+   {
+    "p": "ruim",
+    "ini": 1.744,
+    "fim": 1.966
+   },
+   {
+    "p": "se",
+    "ini": 2.076,
+    "fim": 2.208
+   },
+   {
+    "p": "sentia",
+    "ini": 2.186,
+    "fim": 2.6
+   },
+   {
+    "p": "mais",
+    "ini": 2.663,
+    "fim": 2.909
+   },
+   {
+    "p": "cansado",
+    "ini": 2.933,
+    "fim": 3.376
+   },
+   {
+    "p": "do",
+    "ini": 3.51,
+    "fim": 3.58
+   },
+   {
+    "p": "que",
+    "ini": 3.63,
+    "fim": 3.693
+   },
+   {
+    "p": "quem",
+    "ini": 3.76,
+    "fim": 3.903
+   },
+   {
+    "p": "recebeu",
+    "ini": 3.928,
+    "fim": 4.32
+   },
+   {
+    "p": "nota",
+    "ini": 4.368,
+    "fim": 4.603
+   },
+   {
+    "p": "boa.",
+    "ini": 4.649,
+    "fim": 4.856
+   },
+   {
+    "p": "Num",
+    "ini": 5.148,
+    "fim": 5.264
+   },
+   {
+    "p": "teste",
+    "ini": 5.314,
+    "fim": 5.705
+   },
+   {
+    "p": "de",
+    "ini": 5.733,
+    "fim": 5.783
+   },
+   {
+    "p": "atenção,",
+    "ini": 5.808,
+    "fim": 6.306
+   },
+   {
+    "p": "deu",
+    "ini": 6.569,
+    "fim": 6.728
+   },
+   {
+    "p": "empate.",
+    "ini": 6.76,
+    "fim": 7.236
+   }
+  ]
+ },
+ "C5": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Antes de olhar a tela, pergunte: como eu acordei?",
+   "fala": "Antes de olhar a tela, pergunte: como eu acordei?"
+  },
+  "dur": 3.6,
+  "palavras": [
+   {
+    "p": "Antes",
+    "ini": 0.16,
+    "fim": 0.493
+   },
+   {
+    "p": "de",
+    "ini": 0.518,
+    "fim": 0.565
+   },
+   {
+    "p": "olhar",
+    "ini": 0.606,
+    "fim": 0.888
+   },
+   {
+    "p": "a",
+    "ini": 0.935,
+    "fim": 0.978
+   },
+   {
+    "p": "tela,",
+    "ini": 1.025,
+    "fim": 1.295
+   },
+   {
+    "p": "pergunte:",
+    "ini": 1.486,
+    "fim": 1.955
+   },
+   {
+    "p": "como",
+    "ini": 2.181,
+    "fim": 2.591
+   },
+   {
+    "p": "eu",
+    "ini": 2.62,
+    "fim": 2.723
+   },
+   {
+    "p": "acordei?",
+    "ini": 2.755,
+    "fim": 3.205
+   }
+  ]
+ },
+ "C6": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Hoje, quem deu a nota foi ele. O relógio ficou de recuperação.",
+   "fala": "Hoje, quem deu a nota foi ele. O relógio ficou de recuperação."
+  },
+  "dur": 4.5333,
+  "palavras": [
+   {
+    "p": "Hoje,",
+    "ini": 0.16,
+    "fim": 0.484
+   },
+   {
+    "p": "quem",
+    "ini": 0.566,
+    "fim": 0.715
+   },
+   {
+    "p": "deu",
+    "ini": 0.754,
+    "fim": 0.916
+   },
+   {
+    "p": "a",
+    "ini": 0.941,
+    "fim": 0.971
+   },
+   {
+    "p": "nota",
+    "ini": 0.991,
+    "fim": 1.305
+   },
+   {
+    "p": "foi",
+    "ini": 1.374,
+    "fim": 1.535
+   },
+   {
+    "p": "ele.",
+    "ini": 1.585,
+    "fim": 1.744
+   },
+   {
+    "p": "O",
+    "ini": 2.09,
+    "fim": 2.136
+   },
+   {
+    "p": "relógio",
+    "ini": 2.18,
+    "fim": 2.625
+   },
+   {
+    "p": "ficou",
+    "ini": 2.675,
+    "fim": 3.046
+   },
+   {
+    "p": "de",
+    "ini": 3.08,
+    "fim": 3.13
+   },
+   {
+    "p": "recuperação.",
+    "ini": 3.155,
+    "fim": 3.784
+   }
+  ]
+ },
+ "C7": {
+  "chave": {
+   "origem": "2026-12_nota_do_sono_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Se gostou, curta e siga para mais.",
+   "fala": "Se gostou, curta e siga para mais."
+  },
+  "dur": 3.0,
+  "palavras": [
+   {
+    "p": "Se",
+    "ini": 0.15,
+    "fim": 0.26
+   },
+   {
+    "p": "gostou,",
+    "ini": 0.299,
+    "fim": 0.65
+   },
+   {
+    "p": "curta",
+    "ini": 0.87,
+    "fim": 1.425
+   },
+   {
+    "p": "e",
+    "ini": 1.45,
+    "fim": 1.529
+   },
+   {
+    "p": "siga",
+    "ini": 1.495,
+    "fim": 1.891
+   },
+   {
+    "p": "para",
+    "ini": 1.935,
+    "fim": 2.059
+   },
+   {
+    "p": "mais.",
+    "ini": 2.109,
+    "fim": 2.445
+   }
+  ]
+ }
+}

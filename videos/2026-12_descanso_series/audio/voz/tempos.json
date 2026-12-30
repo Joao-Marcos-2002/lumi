@@ -1,0 +1,482 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Descansar entre séries? Ela deu três segundos ao braço.",
+   "fala": "Descansar entre séries? Ela deu três segundos ao braço."
+  },
+  "dur": 4.5667,
+  "palavras": [
+   {
+    "p": "Descansar",
+    "ini": 0.18,
+    "fim": 0.85
+   },
+   {
+    "p": "entre",
+    "ini": 0.875,
+    "fim": 1.14
+   },
+   {
+    "p": "séries?",
+    "ini": 1.106,
+    "fim": 1.746
+   },
+   {
+    "p": "Ela",
+    "ini": 2.365,
+    "fim": 2.605
+   },
+   {
+    "p": "deu",
+    "ini": 2.63,
+    "fim": 2.855
+   },
+   {
+    "p": "três",
+    "ini": 2.905,
+    "fim": 3.14
+   },
+   {
+    "p": "segundos",
+    "ini": 3.19,
+    "fim": 3.615
+   },
+   {
+    "p": "ao",
+    "ini": 3.665,
+    "fim": 3.715
+   },
+   {
+    "p": "braço.",
+    "ini": 3.755,
+    "fim": 4.076
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Para ela, bastava. O peso nem saiu do chão.",
+   "fala": "Para ela, bastava. O peso nem saiu do chão."
+  },
+  "dur": 5.2333,
+  "palavras": [
+   {
+    "p": "Para",
+    "ini": 0.138,
+    "fim": 0.34
+   },
+   {
+    "p": "ela,",
+    "ini": 0.39,
+    "fim": 0.6
+   },
+   {
+    "p": "bastava.",
+    "ini": 0.868,
+    "fim": 1.43
+   },
+   {
+    "p": "O",
+    "ini": 2.123,
+    "fim": 2.173
+   },
+   {
+    "p": "peso",
+    "ini": 2.248,
+    "fim": 2.622
+   },
+   {
+    "p": "nem",
+    "ini": 2.688,
+    "fim": 2.913
+   },
+   {
+    "p": "saiu",
+    "ini": 2.87,
+    "fim": 3.358
+   },
+   {
+    "p": "do",
+    "ini": 3.39,
+    "fim": 3.466
+   },
+   {
+    "p": "chão.",
+    "ini": 3.566,
+    "fim": 3.73
+   }
+  ]
+ },
+ "C3": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Deu mais dez segundos. Saíram duas repetições. Antes, eram doze.",
+   "fala": "Deu mais dez segundos. Saíram duas repetições. Antes, eram doze."
+  },
+  "dur": 5.9,
+  "palavras": [
+   {
+    "p": "Deu",
+    "ini": 0.16,
+    "fim": 0.375
+   },
+   {
+    "p": "mais",
+    "ini": 0.425,
+    "fim": 0.818
+   },
+   {
+    "p": "dez",
+    "ini": 0.862,
+    "fim": 1.145
+   },
+   {
+    "p": "segundos.",
+    "ini": 1.215,
+    "fim": 1.748
+   },
+   {
+    "p": "Saíram",
+    "ini": 2.115,
+    "fim": 2.534
+   },
+   {
+    "p": "duas",
+    "ini": 2.608,
+    "fim": 3.028
+   },
+   {
+    "p": "repetições.",
+    "ini": 3.065,
+    "fim": 3.79
+   },
+   {
+    "p": "Antes,",
+    "ini": 3.89,
+    "fim": 4.348
+   },
+   {
+    "p": "eram",
+    "ini": 4.697,
+    "fim": 4.893
+   },
+   {
+    "p": "doze.",
+    "ini": 4.943,
+    "fim": 5.278
+   }
+  ]
+ },
+ "C4": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Nos testes, descansar um minuto rendeu menos repetições do que descansar três.",
+   "fala": "Nos testes, descansar um minuto rendeu menos repetições do que descansar três."
+  },
+  "dur": 6.2333,
+  "palavras": [
+   {
+    "p": "Nos",
+    "ini": 0.152,
+    "fim": 0.326
+   },
+   {
+    "p": "testes,",
+    "ini": 0.374,
+    "fim": 0.79
+   },
+   {
+    "p": "descansar",
+    "ini": 1.066,
+    "fim": 1.517
+   },
+   {
+    "p": "um",
+    "ini": 1.542,
+    "fim": 1.609
+   },
+   {
+    "p": "minuto",
+    "ini": 1.634,
+    "fim": 2.004
+   },
+   {
+    "p": "rendeu",
+    "ini": 2.062,
+    "fim": 2.622
+   },
+   {
+    "p": "menos",
+    "ini": 2.722,
+    "fim": 3.007
+   },
+   {
+    "p": "repetições",
+    "ini": 3.057,
+    "fim": 3.85
+   },
+   {
+    "p": "do",
+    "ini": 3.999,
+    "fim": 4.077
+   },
+   {
+    "p": "que",
+    "ini": 4.149,
+    "fim": 4.252
+   },
+   {
+    "p": "descansar",
+    "ini": 4.309,
+    "fim": 4.92
+   },
+   {
+    "p": "três.",
+    "ini": 5.106,
+    "fim": 5.51
+   }
+  ]
+ },
+ "C5": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Nesse intervalo, o músculo recupera parte da energia para fazer força. Quanto tempo? Depende da carga e do objetivo.",
+   "fala": "Nesse intervalo, o músculo recupera parte da energia para fazer força. Quanto tempo? Depende da carga e do objetivo."
+  },
+  "dur": 8.5667,
+  "palavras": [
+   {
+    "p": "Nesse",
+    "ini": 0.16,
+    "fim": 0.37
+   },
+   {
+    "p": "intervalo,",
+    "ini": 0.395,
+    "fim": 0.94
+   },
+   {
+    "p": "o",
+    "ini": 1.27,
+    "fim": 1.32
+   },
+   {
+    "p": "músculo",
+    "ini": 1.37,
+    "fim": 1.725
+   },
+   {
+    "p": "recupera",
+    "ini": 1.755,
+    "fim": 2.27
+   },
+   {
+    "p": "parte",
+    "ini": 2.365,
+    "fim": 2.73
+   },
+   {
+    "p": "da",
+    "ini": 2.766,
+    "fim": 2.837
+   },
+   {
+    "p": "energia",
+    "ini": 2.87,
+    "fim": 3.38
+   },
+   {
+    "p": "para",
+    "ini": 3.536,
+    "fim": 3.7
+   },
+   {
+    "p": "fazer",
+    "ini": 3.79,
+    "fim": 4.106
+   },
+   {
+    "p": "força.",
+    "ini": 4.215,
+    "fim": 4.615
+   },
+   {
+    "p": "Quanto",
+    "ini": 5.175,
+    "fim": 5.455
+   },
+   {
+    "p": "tempo?",
+    "ini": 5.48,
+    "fim": 5.735
+   },
+   {
+    "p": "Depende",
+    "ini": 6.03,
+    "fim": 6.38
+   },
+   {
+    "p": "da",
+    "ini": 6.405,
+    "fim": 6.49
+   },
+   {
+    "p": "carga",
+    "ini": 6.565,
+    "fim": 6.895
+   },
+   {
+    "p": "e",
+    "ini": 7.015,
+    "fim": 7.186
+   },
+   {
+    "p": "do",
+    "ini": 7.21,
+    "fim": 7.336
+   },
+   {
+    "p": "objetivo.",
+    "ini": 7.38,
+    "fim": 8.025
+   }
+  ]
+ },
+ "C6": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Então ela esperou direito, e o peso subiu. Gostou tanto de descansar que não levantou mais.",
+   "fala": "Então ela esperou direito, e o peso subiu. Gostou tanto de descansar que não levantou mais."
+  },
+  "dur": 7.6,
+  "palavras": [
+   {
+    "p": "Então",
+    "ini": 0.16,
+    "fim": 0.558
+   },
+   {
+    "p": "ela",
+    "ini": 0.591,
+    "fim": 0.701
+   },
+   {
+    "p": "esperou",
+    "ini": 0.726,
+    "fim": 1.074
+   },
+   {
+    "p": "direito,",
+    "ini": 1.125,
+    "fim": 1.5
+   },
+   {
+    "p": "e",
+    "ini": 1.831,
+    "fim": 1.861
+   },
+   {
+    "p": "o",
+    "ini": 1.881,
+    "fim": 1.93
+   },
+   {
+    "p": "peso",
+    "ini": 2.01,
+    "fim": 2.324
+   },
+   {
+    "p": "subiu.",
+    "ini": 2.29,
+    "fim": 2.7
+   },
+   {
+    "p": "Gostou",
+    "ini": 3.404,
+    "fim": 3.752
+   },
+   {
+    "p": "tanto",
+    "ini": 3.821,
+    "fim": 4.115
+   },
+   {
+    "p": "de",
+    "ini": 4.176,
+    "fim": 4.255
+   },
+   {
+    "p": "descansar",
+    "ini": 4.316,
+    "fim": 4.87
+   },
+   {
+    "p": "que",
+    "ini": 5.02,
+    "fim": 5.07
+   },
+   {
+    "p": "não",
+    "ini": 5.091,
+    "fim": 5.23
+   },
+   {
+    "p": "levantou",
+    "ini": 5.24,
+    "fim": 5.6
+   },
+   {
+    "p": "mais.",
+    "ini": 5.645,
+    "fim": 5.92
+   }
+  ]
+ },
+ "C7": {
+  "chave": {
+   "origem": "2026-12_descanso_series_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "E você, quanto descansa entre as séries?",
+   "fala": "E você, quanto descansa entre as séries?"
+  },
+  "dur": 4.4,
+  "palavras": [
+   {
+    "p": "E",
+    "ini": 0.16,
+    "fim": 0.21
+   },
+   {
+    "p": "você,",
+    "ini": 0.254,
+    "fim": 0.554
+   },
+   {
+    "p": "quanto",
+    "ini": 0.816,
+    "fim": 1.125
+   },
+   {
+    "p": "descansa",
+    "ini": 1.166,
+    "fim": 1.794
+   },
+   {
+    "p": "entre",
+    "ini": 1.919,
+    "fim": 2.426
+   },
+   {
+    "p": "as",
+    "ini": 2.46,
+    "fim": 2.535
+   },
+   {
+    "p": "séries?",
+    "ini": 2.71,
+    "fim": 3.239
+   }
+  ]
+ }
+}

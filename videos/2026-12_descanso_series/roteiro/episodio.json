@@ -1,0 +1,248 @@
+{
+ "titulo": "Quanto descansar entre as séries?",
+ "categoria": "Treino",
+ "formato": "Comédia de hábito (2D em cenário 3D)",
+ "metodo": 2,
+ "trava": 1,
+ "ritmo": 1.08,
+ "pausa_max": 0.22,
+ "objetivo": "comentario",
+ "motivo_duracao": "Precisa contar o que foi testado, por que acontece e de que depende o tempo",
+ "gancho": {
+  "tema": "@Descansar",
+  "pergunta": "@séries?"
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Descansar entre séries? Ela deu três segundos ao braço.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "bipe",
+     0,
+     0.3
+    ],
+    [
+     "treme",
+     0.1,
+     0.35
+    ],
+    [
+     "bipe",
+     "@três",
+     0.35
+    ]
+   ],
+   "cauda": 0.35,
+   "frase": true,
+   "leg_y": 1450,
+   "lead": 0.12
+  },
+  {
+   "id": "C2",
+   "texto": "Para ela, bastava. O peso nem saiu do chão.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "passos",
+     "@bastava.",
+     0.4
+    ],
+    [
+     "forca",
+     "@peso",
+     0.4
+    ],
+    [
+     "ferro",
+     "@chão.+0.12",
+     0.7
+    ],
+    [
+     "assovio",
+     "@chão.+0.5",
+     0.45
+    ]
+   ],
+   "cauda": 1.35,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "bastava.": 0.25
+   }
+  },
+  {
+   "id": "C3",
+   "texto": "Deu mais dez segundos. Saíram duas repetições. Antes, eram doze.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "bipes",
+     "@mais",
+     0.25
+    ],
+    [
+     "sobe",
+     "@Saíram",
+     0.4
+    ],
+    [
+     "sobe",
+     "@duas",
+     0.4
+    ],
+    [
+     "ferro",
+     "@repetições.-0.24",
+     0.25
+    ],
+    [
+     "placar",
+     "@doze.",
+     0.5
+    ]
+   ],
+   "cauda": 0.5,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C4",
+   "texto": "Nos testes, descansar um minuto rendeu menos repetições do que descansar três.",
+   "afirmacoes": [
+    "A1",
+    "A2"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "placar",
+     "@um",
+     0.35
+    ],
+    [
+     "conta",
+     "@rendeu",
+     0.3
+    ],
+    [
+     "placar",
+     "@três.",
+     0.4
+    ]
+   ],
+   "cauda": 0.55,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C5",
+   "texto": "Nesse intervalo, o músculo recupera parte da energia para fazer força. Quanto tempo? Depende da carga e do objetivo.",
+   "afirmacoes": [
+    "A3",
+    "A4"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "carrega",
+     "@recupera",
+     0.35
+    ],
+    [
+     "placar",
+     "@Quanto",
+     0.35
+    ],
+    [
+     "ferro",
+     "@carga",
+     0.35
+    ],
+    [
+     "sino",
+     "@objetivo.",
+     0.35
+    ]
+   ],
+   "cauda": 0.4,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "força.": 0.3
+   }
+  },
+  {
+   "id": "C6",
+   "texto": "Então ela esperou direito, e o peso subiu. Gostou tanto de descansar que não levantou mais.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "bipes",
+     "@esperou",
+     0.25
+    ],
+    [
+     "sobe",
+     "@subiu.-0.25",
+     0.5
+    ],
+    [
+     "tada",
+     "@subiu.+0.05",
+     0.4
+    ],
+    [
+     "cama",
+     "@Gostou.+0.05",
+     0.4
+    ],
+    [
+     "ronco",
+     "@mais.+0.3",
+     0.7
+    ]
+   ],
+   "cauda": 1.5,
+   "frase": true,
+   "leg_y": 1450,
+   "pausas": {
+    "subiu.": 0.4
+   }
+  },
+  {
+   "id": "C7",
+   "texto": "E você, quanto descansa entre as séries?",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "bipe",
+     "@você,",
+     0.3
+    ],
+    [
+     "tosse",
+     "@séries?.+0.15",
+     0.5
+    ]
+   ],
+   "cauda": 1.0,
+   "frase": true,
+   "leg_y": 1450
+  }
+ ],
+ "titulo_na_cena": "DESCANSO"
+}

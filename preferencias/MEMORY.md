@@ -1,0 +1,22 @@
+- [Decisões do canal de saúde](canal-saude-decisoes.md) — escopo, raiz no D: e o que exige autorização (voz em uso: ver ElevenLabs abaixo)
+- [Economia e convite final](economia-e-convite.md) — gastar o mínimo e aprender a cada vídeo (a pergunta final caiu em 29/12/2026)
+- [ElevenLabs só quando ele mandar](voz-excecao-elevenlabs.md) — do vídeo 14 em diante, voz Will Deep (CstacWqMhJQlnfLPxRG4), uma geração por vídeo
+- [Ritmo, duração e gancho](ritmo-duracao-gancho.md) — diminuir bastante: mirar 30-35 s, teto 40 s, até 90 palavras com o convite; voz 8% mais rápida, pergunta até 3 s, legenda alta
+- [Produção contínua](producao-continua.md) — "continua" ou um retorno dele já inicia o próximo lote (METODO_LUME.md seções 0 e 0.1 + PAUTA_TEMAS.md + PRODUCAO_CONTINUA.md); não parar entre lotes, só quando acabar o crédito; mesma qualidade; nunca publicar
+- [Clareza antes da duração](clareza-antes-da-duracao.md) — encurtar sem frase telegráfica; didático, explicativo e eloquente
+- [Linha de temas úteis](linha-de-temas-uteis.md) — vídeo 17 em diante: temas úteis e variados, pauta em PAUTA_TEMAS.md; produção em massa autorizada
+- [Capas e textos: não fazer](padrao-de-capas.md) — ele faz capa e textos de publicação; o padrão de capas só vale se ele pedir uma
+- [Identidade de humor](formato-divertido.md) — nonsense, falso documentário, pós-ironia, gritos falsos; nunca avisar a piada; vídeo 23: ritmo aprovado, animação achada pobre; quer também drama de percepção absurda (alternativa, não regra)
+- [Evoluir a cada vídeo](evoluir-a-cada-video.md) — ler e atualizar METODO_LUME.md; variar formato por tema com a mesma qualidade e mínima interferência dele
+- [História com lógica](historia-logica.md) — humor absurdo, história lógica; todo roteiro passa pela trava de coerência (METODO_LUME.md 3.2) e sai só com mapa causal, roteiro e auditoria
+- [Dados com tamanho](dados-com-tamanho.md) — dizer e mostrar quanto muda (%), não só a direção; número sempre da fonte
+- [Espectador cego e ritmo](espectador-cego-e-ritmo.md) — subagente revisor em todos os vídeos; ~1 em 4 mais caótico; flash-forward raríssimo; nada disso é cota
+- [Academia útil na frente](academia-util.md) — 29/12/2026: mais vídeos de treino por objetivo e do que comer, úteis de verdade; pode mudar a ordem da fila
+- [História durante a explicação](historia-durante-a-explicacao.md) — ciência dentro da metáfora, menos placas e gráficos, 24 como referência; ler DIRECAO_PROXIMOS_VIDEOS.md
+- [Premissa com ligação direta](premissa-com-ligacao-direta.md) — vídeo 82: mágico forçado; personagem precisa ter a ver com o tema, não só com um detalhe do estudo; manter o vídeo
+- [Câmera e abordagem](direcao-de-camera-e-abordagem.md) — nem todo vídeo com personagem personificado; câmera e animação com intenção (METODO_LUME.md 3.10)
+- [Vídeo 41 como referência didática](video-41-referencia-didatica.md) — muito bom: bem explicado, boa história e narração, sem humor forçado
+- [Abertura apelativa e convite](abertura-apelativa-e-cta.md) — vídeos novos: 4 primeiros segundos mais fortes; fim sempre com "se gostou, curta e siga para mais", sem pergunta "e você...?"
+- [Conselho, dados e continuidade](conselho-dados-continuidade.md) — vídeo 86: quem segue o conselho termina bem; comparação com os dois grupos; em cada troca de cena, onde, quando e por quê
+- [Tema repetido e piada final](tema-repetido-e-piada-final.md) — vídeo 91: buscar em todos os roteiros antes de escolher tema (ja_fiz.py); piada final preparada, nunca de repente
+- [Protagonista e desafio de pausa](protagonista-e-desafio-de-pausa.md) — especial "Essa rep contou?"; protagonista é a atleta do vídeo 41 (rabo de cavalo, faixa branca, camiseta vermelha); v2 sem narração, tela limpa, anatomia real

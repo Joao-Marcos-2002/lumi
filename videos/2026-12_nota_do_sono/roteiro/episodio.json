@@ -1,0 +1,170 @@
+{
+ "titulo": "A nota do seu sono pode cansar você?",
+ "categoria": "Sono",
+ "formato": "Escola em que o relógio é o professor",
+ "metodo": 2,
+ "trava": 1,
+ "ritmo": 1.1,
+ "pausa_max": 0.16,
+ "objetivo": "comentario",
+ "motivo_duracao": "Dentro do limite de 90 palavras",
+ "gancho": {
+  "tema": "@acordou",
+  "pergunta": "@três"
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Ele acordou ótimo. Aí o relógio deu nota três para o sono dele.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "acorda",
+     "@ótimo.",
+     0.35
+    ],
+    [
+     "nota",
+     "@três",
+     0.35
+    ]
+   ],
+   "cauda": 0.2,
+   "frase": true,
+   "leg_y": 1450,
+   "lead": 0.08
+  },
+  {
+   "id": "C2",
+   "texto": "Pronto: olheira, bocejo e café duplo. O cansaço veio depois da nota.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "desce",
+     "@olheira,",
+     0.3
+    ],
+    [
+     "cafe",
+     "@duplo.",
+     0.3
+    ]
+   ],
+   "cauda": 0.25,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C3",
+   "texto": "Cientistas fizeram isso de propósito: deram notas falsas a sessenta e três pessoas com insônia.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "carimbo",
+     "@falsas",
+     0.35
+    ]
+   ],
+   "cauda": 0.2,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C4",
+   "texto": "À noite, quem recebeu nota ruim se sentia mais cansado do que quem recebeu nota boa. Num teste de atenção, deu empate.",
+   "afirmacoes": [
+    "A2",
+    "A3"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "triste",
+     "@cansado",
+     0.3
+    ],
+    [
+     "feliz",
+     "@boa.",
+     0.3
+    ],
+    [
+     "igual",
+     "@empate.",
+     0.35
+    ]
+   ],
+   "cauda": 0.3,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C5",
+   "texto": "Antes de olhar a tela, pergunte: como eu acordei?",
+   "afirmacoes": [
+    "A4"
+   ],
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "vira",
+     "@tela,",
+     0.35
+    ]
+   ],
+   "cauda": 0.25,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C6",
+   "texto": "Hoje, quem deu a nota foi ele. O relógio ficou de recuperação.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "caneta",
+     "@nota",
+     0.3
+    ],
+    [
+     "sinal",
+     "@recuperação.",
+     0.3
+    ]
+   ],
+   "cauda": 0.6,
+   "frase": true,
+   "leg_y": 1450
+  },
+  {
+   "id": "C7",
+   "texto": "Se gostou, curta e siga para mais.",
+   "sem_fato": true,
+   "destaques": {},
+   "titulos": [],
+   "sons": [
+    [
+     "curte",
+     "@curta",
+     0.4
+    ]
+   ],
+   "cauda": 0.4,
+   "frase": true,
+   "leg_y": 1450
+  }
+ ],
+ "titulo_na_cena": "NOTA DO SONO"
+}

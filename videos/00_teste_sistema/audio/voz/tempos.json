@@ -1,0 +1,92 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "0b1aee12a49d5ab3.wav",
+   "texto": "Este é um teste do sistema.",
+   "fala": "Este é um teste do sistema."
+  },
+  "dur": 1.9,
+  "palavras": [
+   {
+    "p": "Este",
+    "ini": 0.16,
+    "fim": 0.464
+   },
+   {
+    "p": "é",
+    "ini": 0.494,
+    "fim": 0.524
+   },
+   {
+    "p": "um",
+    "ini": 0.544,
+    "fim": 0.644
+   },
+   {
+    "p": "teste",
+    "ini": 0.735,
+    "fim": 1.079
+   },
+   {
+    "p": "do",
+    "ini": 1.104,
+    "fim": 1.175
+   },
+   {
+    "p": "sistema.",
+    "ini": 1.154,
+    "fim": 1.604
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "0b1aee12a49d5ab3.wav",
+   "texto": "Agora, o coração aparece com voz e legenda.",
+   "fala": "Agora, o coração aparece com voz e legenda."
+  },
+  "dur": 3.1,
+  "palavras": [
+   {
+    "p": "Agora,",
+    "ini": 0.16,
+    "fim": 0.548
+   },
+   {
+    "p": "o",
+    "ini": 0.74,
+    "fim": 0.869
+   },
+   {
+    "p": "coração",
+    "ini": 0.919,
+    "fim": 1.294
+   },
+   {
+    "p": "aparece",
+    "ini": 1.309,
+    "fim": 1.679
+   },
+   {
+    "p": "com",
+    "ini": 1.709,
+    "fim": 1.884
+   },
+   {
+    "p": "voz",
+    "ini": 1.934,
+    "fim": 2.179
+   },
+   {
+    "p": "e",
+    "ini": 2.204,
+    "fim": 2.234
+   },
+   {
+    "p": "legenda.",
+    "ini": 2.279,
+    "fim": 2.618
+   }
+  ]
+ }
+}

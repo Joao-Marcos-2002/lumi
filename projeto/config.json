@@ -1,0 +1,32 @@
+{
+ "voz": {
+  "id": "en-us-ludo",
+  "modelo": "gemini-3.8-flash-tts",
+  "pedidos_por_dia": 10,
+  "estilo": "Native Brazilian Portuguese speaker from São Paulo, neutral urban accent, never foreign or Iberian. Young adult, clear mid pitch. Warm and conversational, like a creator talking to camera."
+ },
+ "area_segura": {
+  "x": [
+   120,
+   960
+  ],
+  "y": [
+   270,
+   1480
+  ],
+  "legenda_y": 1380
+ },
+ "fonte": "Montserrat ExtraBold",
+ "metodo2": {
+  "ritmo": 1.08,
+  "ritmo_max": 1.1,
+  "palavras_por_min": 165,
+  "duracao": [
+   30,
+   40
+  ],
+  "tema_ate": 1.5,
+  "pergunta_ate": 3.0,
+  "legenda_y": 1200
+ }
+}

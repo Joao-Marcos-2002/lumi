@@ -1,0 +1,607 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Silêncio na reunião. E a sua barriga resolve falar.",
+   "fala": "Silêncio na reunião. E a sua barriga resolve falar."
+  },
+  "dur": 5.2667,
+  "palavras": [
+   {
+    "p": "Silêncio",
+    "ini": 0.91,
+    "fim": 1.649
+   },
+   {
+    "p": "na",
+    "ini": 1.674,
+    "fim": 1.744
+   },
+   {
+    "p": "reunião.",
+    "ini": 1.774,
+    "fim": 2.24
+   },
+   {
+    "p": "E",
+    "ini": 2.534,
+    "fim": 2.566
+   },
+   {
+    "p": "a",
+    "ini": 2.629,
+    "fim": 2.659
+   },
+   {
+    "p": "sua",
+    "ini": 2.7,
+    "fim": 2.839
+   },
+   {
+    "p": "barriga",
+    "ini": 2.864,
+    "fim": 3.219
+   },
+   {
+    "p": "resolve",
+    "ini": 3.331,
+    "fim": 3.801
+   },
+   {
+    "p": "falar.",
+    "ini": 3.914,
+    "fim": 4.43
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Parece fome. Mas pode ser faxina.",
+   "fala": "Parece fome. Mas pode ser faxina."
+  },
+  "dur": 3.4333,
+  "palavras": [
+   {
+    "p": "Parece",
+    "ini": 0.16,
+    "fim": 0.505
+   },
+   {
+    "p": "fome.",
+    "ini": 0.505,
+    "fim": 0.8
+   },
+   {
+    "p": "Mas",
+    "ini": 1.22,
+    "fim": 1.77
+   },
+   {
+    "p": "pode",
+    "ini": 1.99,
+    "fim": 2.2
+   },
+   {
+    "p": "ser",
+    "ini": 2.13,
+    "fim": 2.46
+   },
+   {
+    "p": "faxina.",
+    "ini": 2.605,
+    "fim": 3.16
+   }
+  ]
+ },
+ "C3": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Quando o estômago e o intestino delgado esvaziam, de tempos em tempos, uma onda de apertos varre tudo para frente.",
+   "fala": "Quando o estômago e o intestino delgado esvaziam, de tempos em tempos, uma onda de apertos varre tudo para frente."
+  },
+  "dur": 6.8667,
+  "palavras": [
+   {
+    "p": "Quando",
+    "ini": 0.16,
+    "fim": 0.331
+   },
+   {
+    "p": "o",
+    "ini": 0.356,
+    "fim": 0.386
+   },
+   {
+    "p": "estômago",
+    "ini": 0.406,
+    "fim": 0.995
+   },
+   {
+    "p": "e",
+    "ini": 1.055,
+    "fim": 1.085
+   },
+   {
+    "p": "o",
+    "ini": 1.105,
+    "fim": 1.135
+   },
+   {
+    "p": "intestino",
+    "ini": 1.155,
+    "fim": 1.59
+   },
+   {
+    "p": "delgado",
+    "ini": 1.632,
+    "fim": 2.052
+   },
+   {
+    "p": "esvaziam,",
+    "ini": 2.065,
+    "fim": 2.612
+   },
+   {
+    "p": "de",
+    "ini": 2.839,
+    "fim": 2.901
+   },
+   {
+    "p": "tempos",
+    "ini": 2.95,
+    "fim": 3.182
+   },
+   {
+    "p": "em",
+    "ini": 3.192,
+    "fim": 3.262
+   },
+   {
+    "p": "tempos,",
+    "ini": 3.311,
+    "fim": 3.896
+   },
+   {
+    "p": "uma",
+    "ini": 3.925,
+    "fim": 4.1
+   },
+   {
+    "p": "onda",
+    "ini": 4.154,
+    "fim": 4.441
+   },
+   {
+    "p": "de",
+    "ini": 4.49,
+    "fim": 4.55
+   },
+   {
+    "p": "apertos",
+    "ini": 4.752,
+    "fim": 5.357
+   },
+   {
+    "p": "varre",
+    "ini": 5.47,
+    "fim": 5.702
+   },
+   {
+    "p": "tudo",
+    "ini": 5.85,
+    "fim": 6.03
+   },
+   {
+    "p": "para",
+    "ini": 6.062,
+    "fim": 6.195
+   },
+   {
+    "p": "frente.",
+    "ini": 6.245,
+    "fim": 6.572
+   }
+  ]
+ },
+ "C4": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Ela empurra restos, líquido e ar. E é essa mistura espremida que parece fazer isso.",
+   "fala": "Ela empurra restos, líquido e ar. E é essa mistura espremida que parece fazer isso."
+  },
+  "dur": 6.6333,
+  "palavras": [
+   {
+    "p": "Ela",
+    "ini": 0.16,
+    "fim": 0.31
+   },
+   {
+    "p": "empurra",
+    "ini": 0.335,
+    "fim": 0.687
+   },
+   {
+    "p": "restos,",
+    "ini": 0.74,
+    "fim": 1.372
+   },
+   {
+    "p": "líquido",
+    "ini": 1.412,
+    "fim": 1.847
+   },
+   {
+    "p": "e",
+    "ini": 1.952,
+    "fim": 2.002
+   },
+   {
+    "p": "ar.",
+    "ini": 2.042,
+    "fim": 2.376
+   },
+   {
+    "p": "E",
+    "ini": 2.675,
+    "fim": 2.737
+   },
+   {
+    "p": "é",
+    "ini": 2.805,
+    "fim": 2.835
+   },
+   {
+    "p": "essa",
+    "ini": 2.855,
+    "fim": 3.112
+   },
+   {
+    "p": "mistura",
+    "ini": 3.137,
+    "fim": 3.487
+   },
+   {
+    "p": "espremida",
+    "ini": 3.512,
+    "fim": 4.292
+   },
+   {
+    "p": "que",
+    "ini": 4.342,
+    "fim": 4.392
+   },
+   {
+    "p": "parece",
+    "ini": 4.442,
+    "fim": 4.716
+   },
+   {
+    "p": "fazer",
+    "ini": 4.752,
+    "fim": 4.927
+   },
+   {
+    "p": "isso.",
+    "ini": 4.97,
+    "fim": 5.236
+   }
+  ]
+ },
+ "C5": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Com a barriga vazia, falta comida para abafar. Aí o som sai mais alto.",
+   "fala": "Com a barriga vazia, falta comida para abafar. Aí o som sai mais alto."
+  },
+  "dur": 4.5667,
+  "palavras": [
+   {
+    "p": "Com",
+    "ini": 0.16,
+    "fim": 0.268
+   },
+   {
+    "p": "a",
+    "ini": 0.293,
+    "fim": 0.323
+   },
+   {
+    "p": "barriga",
+    "ini": 0.34,
+    "fim": 0.615
+   },
+   {
+    "p": "vazia,",
+    "ini": 0.643,
+    "fim": 1.058
+   },
+   {
+    "p": "falta",
+    "ini": 1.217,
+    "fim": 1.545
+   },
+   {
+    "p": "comida",
+    "ini": 1.625,
+    "fim": 2.095
+   },
+   {
+    "p": "para",
+    "ini": 2.175,
+    "fim": 2.31
+   },
+   {
+    "p": "abafar.",
+    "ini": 2.337,
+    "fim": 2.728
+   },
+   {
+    "p": "Aí",
+    "ini": 3.295,
+    "fim": 3.438
+   },
+   {
+    "p": "o",
+    "ini": 3.463,
+    "fim": 3.493
+   },
+   {
+    "p": "som",
+    "ini": 3.483,
+    "fim": 3.728
+   },
+   {
+    "p": "sai",
+    "ini": 3.708,
+    "fim": 3.858
+   },
+   {
+    "p": "mais",
+    "ini": 3.868,
+    "fim": 4.045
+   },
+   {
+    "p": "alto.",
+    "ini": 4.075,
+    "fim": 4.268
+   }
+  ]
+ },
+ "C6": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Às vezes, a fome chega junto. Quando você come, a faxina para. O barulho, nem sempre.",
+   "fala": "Às vezes, a fome chega junto. Quando você come, a faxina para. O barulho, nem sempre."
+  },
+  "dur": 6.2667,
+  "palavras": [
+   {
+    "p": "Às",
+    "ini": 0.16,
+    "fim": 0.27
+   },
+   {
+    "p": "vezes,",
+    "ini": 0.3,
+    "fim": 0.744
+   },
+   {
+    "p": "a",
+    "ini": 0.781,
+    "fim": 0.818
+   },
+   {
+    "p": "fome",
+    "ini": 0.905,
+    "fim": 1.119
+   },
+   {
+    "p": "chega",
+    "ini": 1.18,
+    "fim": 1.378
+   },
+   {
+    "p": "junto.",
+    "ini": 1.4,
+    "fim": 1.759
+   },
+   {
+    "p": "Quando",
+    "ini": 2.223,
+    "fim": 2.403
+   },
+   {
+    "p": "você",
+    "ini": 2.42,
+    "fim": 2.65
+   },
+   {
+    "p": "come,",
+    "ini": 2.71,
+    "fim": 2.989
+   },
+   {
+    "p": "a",
+    "ini": 3.259,
+    "fim": 3.289
+   },
+   {
+    "p": "faxina",
+    "ini": 3.279,
+    "fim": 3.721
+   },
+   {
+    "p": "para.",
+    "ini": 3.78,
+    "fim": 3.969
+   },
+   {
+    "p": "O",
+    "ini": 4.515,
+    "fim": 4.553
+   },
+   {
+    "p": "barulho,",
+    "ini": 4.64,
+    "fim": 5.345
+   },
+   {
+    "p": "nem",
+    "ini": 5.37,
+    "fim": 5.51
+   },
+   {
+    "p": "sempre.",
+    "ini": 5.499,
+    "fim": 5.967
+   }
+  ]
+ },
+ "C7": {
+  "chave": {
+   "origem": "642cf0948e4ddc3f.wav",
+   "texto": "Na maioria das vezes, é só o corpo funcionando. Então, pode avisar: não sou eu, é a limpeza.",
+   "fala": "Na maioria das vezes, é só o corpo funcionando. Então, pode avisar: não sou eu, é a limpeza."
+  },
+  "dur": 7.5,
+  "palavras": [
+   {
+    "p": "Na",
+    "ini": 0.16,
+    "fim": 0.26
+   },
+   {
+    "p": "maioria",
+    "ini": 0.31,
+    "fim": 0.62
+   },
+   {
+    "p": "das",
+    "ini": 0.645,
+    "fim": 0.767
+   },
+   {
+    "p": "vezes,",
+    "ini": 0.8,
+    "fim": 1.317
+   },
+   {
+    "p": "é",
+    "ini": 1.367,
+    "fim": 1.417
+   },
+   {
+    "p": "só",
+    "ini": 1.387,
+    "fim": 1.631
+   },
+   {
+    "p": "o",
+    "ini": 1.662,
+    "fim": 1.695
+   },
+   {
+    "p": "corpo",
+    "ini": 1.761,
+    "fim": 2.03
+   },
+   {
+    "p": "funcionando.",
+    "ini": 2.08,
+    "fim": 2.567
+   },
+   {
+    "p": "Então,",
+    "ini": 3.157,
+    "fim": 3.347
+   },
+   {
+    "p": "pode",
+    "ini": 3.53,
+    "fim": 3.697
+   },
+   {
+    "p": "avisar:",
+    "ini": 3.72,
+    "fim": 3.977
+   },
+   {
+    "p": "não",
+    "ini": 4.502,
+    "fim": 4.66
+   },
+   {
+    "p": "sou",
+    "ini": 4.637,
+    "fim": 4.8
+   },
+   {
+    "p": "eu,",
+    "ini": 4.825,
+    "fim": 4.967
+   },
+   {
+    "p": "é",
+    "ini": 5.395,
+    "fim": 5.453
+   },
+   {
+    "p": "a",
+    "ini": 5.48,
+    "fim": 5.51
+   },
+   {
+    "p": "limpeza.",
+    "ini": 5.53,
+    "fim": 5.907
+   }
+  ]
+ },
+ "C8": {
+  "chave": {
+   "origem": "fba56974d4836f25.wav",
+   "texto": "Comenta “Ronco” se vocês gostaram do vídeo.",
+   "fala": "Comenta \"Ronco\" se vocês gostaram do vídeo."
+  },
+  "dur": 2.9,
+  "palavras": [
+   {
+    "p": "Comenta",
+    "ini": 0.21,
+    "fim": 0.589
+   },
+   {
+    "p": "“Ronco”",
+    "ini": 0.743,
+    "fim": 1.093
+   },
+   {
+    "p": "se",
+    "ini": 1.273,
+    "fim": 1.39
+   },
+   {
+    "p": "vocês",
+    "ini": 1.393,
+    "fim": 1.617
+   },
+   {
+    "p": "gostaram",
+    "ini": 1.643,
+    "fim": 1.945
+   },
+   {
+    "p": "do",
+    "ini": 1.97,
+    "fim": 2.028
+   },
+   {
+    "p": "vídeo.",
+    "ini": 2.058,
+    "fim": 2.273
+   }
+  ]
+ }
+}

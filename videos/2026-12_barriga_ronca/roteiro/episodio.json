@@ -1,0 +1,226 @@
+{
+ "titulo": "Por que a barriga ronca justo no silêncio?",
+ "categoria": "Dúvidas populares",
+ "formato": "Causa escondida",
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Silêncio na reunião. E a sua barriga resolve falar.",
+   "sem_fato": true,
+   "destaques": {
+    "barriga": "amarelo"
+   },
+   "titulos": [
+    [
+     "NÃO É SÓ FOME",
+     0,
+     2.4,
+     "amarelo",
+     335
+    ]
+   ],
+   "cauda": 0.7,
+   "sons": [
+    [
+     "ronco",
+     0,
+     1.1
+    ],
+    [
+     "ronco",
+     "@falar.",
+     0.8
+    ]
+   ],
+   "lead": 0.85
+  },
+  {
+   "id": "C2",
+   "texto": "Parece fome. Mas pode ser faxina.",
+   "afirmacoes": [
+    "A1"
+   ],
+   "destaques": {
+    "faxina": "verde"
+   },
+   "sons": [
+    [
+     "whoosh",
+     "@Mas",
+     0.5
+    ],
+    [
+     "pop",
+     "@faxina",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "C3",
+   "texto": "Quando o estômago e o intestino delgado esvaziam, de tempos em tempos, uma onda de apertos varre tudo para frente.",
+   "afirmacoes": [
+    "A2",
+    "A3"
+   ],
+   "destaques": {
+    "esvaziam": "amarelo",
+    "onda": "verde",
+    "varre": "verde"
+   },
+   "sons": [
+    [
+     "whoosh_baixo",
+     "@onda",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "C4",
+   "texto": "Ela empurra restos, líquido e ar. E é essa mistura espremida que parece fazer isso.",
+   "afirmacoes": [
+    "A4"
+   ],
+   "destaques": {
+    "restos": "amarelo",
+    "líquido": "amarelo",
+    "ar": "branco",
+    "isso": "amarelo"
+   },
+   "cauda": 1.25,
+   "sons": [
+    [
+     "pop",
+     "@restos",
+     0.4
+    ],
+    [
+     "bolhas",
+     "@líquido",
+     0.35
+    ],
+    [
+     "pop",
+     "@ar",
+     0.4
+    ],
+    [
+     "ronco",
+     "@isso.+0.12",
+     1.5
+    ]
+   ]
+  },
+  {
+   "id": "C5",
+   "texto": "Com a barriga vazia, falta comida para abafar. Aí o som sai mais alto.",
+   "afirmacoes": [
+    "A5"
+   ],
+   "destaques": {
+    "vazia": "amarelo",
+    "abafar": "amarelo",
+    "alto": "coral"
+   },
+   "titulos": [
+    [
+     "VAZIA",
+     "@vazia",
+     "fim",
+     "amarelo",
+     832,
+     76
+    ],
+    [
+     "COM COMIDA",
+     "@comida",
+     "fim",
+     "branco",
+     335,
+     76
+    ]
+   ],
+   "sons": [
+    [
+     "ronco",
+     "@alto",
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "C6",
+   "texto": "Às vezes, a fome chega junto. Quando você come, a faxina para. O barulho, nem sempre.",
+   "afirmacoes": [
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "destaques": {
+    "fome": "amarelo",
+    "para": "coral",
+    "barulho": "amarelo"
+   },
+   "sons": [
+    [
+     "pop",
+     "@come",
+     0.4
+    ],
+    [
+     "ronco",
+     "@barulho",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "C7",
+   "texto": "Na maioria das vezes, é só o corpo funcionando. Então, pode avisar: não sou eu, é a limpeza.",
+   "afirmacoes": [
+    "A9"
+   ],
+   "destaques": {
+    "corpo": "verde",
+    "limpeza": "verde"
+   },
+   "cauda": 1.5,
+   "sons": [
+    [
+     "ronco",
+     "@limpeza.+0.5",
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "C8",
+   "texto": "Comenta “Ronco” se vocês gostaram do vídeo.",
+   "fala": "Comenta \"Ronco\" se vocês gostaram do vídeo.",
+   "sem_fato": true,
+   "destaques": {
+    "Ronco": "amarelo"
+   },
+   "titulos": [
+    [
+     "COMENTA: RONCO",
+     "@Ronco",
+     "fim",
+     "amarelo",
+     335
+    ]
+   ],
+   "lead": 0.15,
+   "cauda": 0.6,
+   "sons": [
+    [
+     "pop",
+     "@Ronco",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "sem_convite": true
+}

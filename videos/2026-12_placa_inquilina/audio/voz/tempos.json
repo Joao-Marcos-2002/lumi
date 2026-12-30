@@ -1,0 +1,612 @@
+{
+ "C1": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Placa no dente é uma inquilina que nunca pagou aluguel.",
+   "fala": "Placa no dente é uma inquilina que nunca pagou aluguel."
+  },
+  "dur": 4.3,
+  "palavras": [
+   {
+    "p": "Placa",
+    "ini": 0.18,
+    "fim": 0.53
+   },
+   {
+    "p": "no",
+    "ini": 0.58,
+    "fim": 0.63
+   },
+   {
+    "p": "dente",
+    "ini": 0.67,
+    "fim": 1.016
+   },
+   {
+    "p": "é",
+    "ini": 1.225,
+    "fim": 1.267
+   },
+   {
+    "p": "uma",
+    "ini": 1.325,
+    "fim": 1.46
+   },
+   {
+    "p": "inquilina",
+    "ini": 1.485,
+    "fim": 2.096
+   },
+   {
+    "p": "que",
+    "ini": 2.245,
+    "fim": 2.371
+   },
+   {
+    "p": "nunca",
+    "ini": 2.605,
+    "fim": 3.01
+   },
+   {
+    "p": "pagou",
+    "ini": 3.06,
+    "fim": 3.405
+   },
+   {
+    "p": "aluguel.",
+    "ini": 3.43,
+    "fim": 3.811
+   }
+  ]
+ },
+ "C2": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Para despejá-la, mandaram a água.",
+   "fala": "Para despejá-la, mandaram a água."
+  },
+  "dur": 2.8333,
+  "palavras": [
+   {
+    "p": "Para",
+    "ini": 0.159,
+    "fim": 0.356
+   },
+   {
+    "p": "despejá-la,",
+    "ini": 0.381,
+    "fim": 1.01
+   },
+   {
+    "p": "mandaram",
+    "ini": 1.334,
+    "fim": 1.881
+   },
+   {
+    "p": "a",
+    "ini": 1.934,
+    "fim": 2.001
+   },
+   {
+    "p": "água.",
+    "ini": 2.064,
+    "fim": 2.35
+   }
+  ]
+ },
+ "C3": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "A água pediu licença. A placa nem levantou da poltrona.",
+   "fala": "A água pediu licença. A placa nem levantou da poltrona."
+  },
+  "dur": 5.0,
+  "palavras": [
+   {
+    "p": "A",
+    "ini": 0.16,
+    "fim": 0.227
+   },
+   {
+    "p": "água",
+    "ini": 0.28,
+    "fim": 0.5
+   },
+   {
+    "p": "pediu",
+    "ini": 0.55,
+    "fim": 0.805
+   },
+   {
+    "p": "licença.",
+    "ini": 0.83,
+    "fim": 1.545
+   },
+   {
+    "p": "A",
+    "ini": 1.992,
+    "fim": 2.032
+   },
+   {
+    "p": "placa",
+    "ini": 2.082,
+    "fim": 2.445
+   },
+   {
+    "p": "nem",
+    "ini": 2.505,
+    "fim": 2.693
+   },
+   {
+    "p": "levantou",
+    "ini": 2.725,
+    "fim": 3.24
+   },
+   {
+    "p": "da",
+    "ini": 3.265,
+    "fim": 3.34
+   },
+   {
+    "p": "poltrona.",
+    "ini": 3.377,
+    "fim": 3.829
+   }
+  ]
+ },
+ "C4": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "É que a placa é um biofilme: micróbios presos numa camada grudenta.",
+   "fala": "É que a placa é um biofilme: micróbios presos numa camada grudenta."
+  },
+  "dur": 5.6,
+  "palavras": [
+   {
+    "p": "É",
+    "ini": 0.16,
+    "fim": 0.21
+   },
+   {
+    "p": "que",
+    "ini": 0.247,
+    "fim": 0.302
+   },
+   {
+    "p": "a",
+    "ini": 0.352,
+    "fim": 0.385
+   },
+   {
+    "p": "placa",
+    "ini": 0.45,
+    "fim": 0.834
+   },
+   {
+    "p": "é",
+    "ini": 1.03,
+    "fim": 1.104
+   },
+   {
+    "p": "um",
+    "ini": 1.137,
+    "fim": 1.241
+   },
+   {
+    "p": "biofilme:",
+    "ini": 1.365,
+    "fim": 2.094
+   },
+   {
+    "p": "micróbios",
+    "ini": 2.415,
+    "fim": 3.171
+   },
+   {
+    "p": "presos",
+    "ini": 3.25,
+    "fim": 3.807
+   },
+   {
+    "p": "numa",
+    "ini": 3.845,
+    "fim": 4.05
+   },
+   {
+    "p": "camada",
+    "ini": 4.1,
+    "fim": 4.502
+   },
+   {
+    "p": "grudenta.",
+    "ini": 4.55,
+    "fim": 5.044
+   }
+  ]
+ },
+ "C5": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Num estudo com doze pessoas, bochechos antes da escovação removeram menos de cinco por cento da placa. Bochechar não basta: é preciso esfregar.",
+   "fala": "Num estudo com doze pessoas, bochechos antes da escovação removeram menos de cinco por cento da placa. Bochechar não basta: é preciso esfregar."
+  },
+  "dur": 11.2333,
+  "palavras": [
+   {
+    "p": "Num",
+    "ini": 0.16,
+    "fim": 0.27
+   },
+   {
+    "p": "estudo",
+    "ini": 0.295,
+    "fim": 0.746
+   },
+   {
+    "p": "com",
+    "ini": 0.806,
+    "fim": 1.006
+   },
+   {
+    "p": "doze",
+    "ini": 1.291,
+    "fim": 1.705
+   },
+   {
+    "p": "pessoas,",
+    "ini": 1.757,
+    "fim": 2.376
+   },
+   {
+    "p": "bochechos",
+    "ini": 2.696,
+    "fim": 3.397
+   },
+   {
+    "p": "antes",
+    "ini": 3.461,
+    "fim": 3.806
+   },
+   {
+    "p": "da",
+    "ini": 3.831,
+    "fim": 3.883
+   },
+   {
+    "p": "escovação",
+    "ini": 3.908,
+    "fim": 4.476
+   },
+   {
+    "p": "removeram",
+    "ini": 4.632,
+    "fim": 5.221
+   },
+   {
+    "p": "menos",
+    "ini": 5.275,
+    "fim": 5.646
+   },
+   {
+    "p": "de",
+    "ini": 5.69,
+    "fim": 5.761
+   },
+   {
+    "p": "cinco",
+    "ini": 5.731,
+    "fim": 6.113
+   },
+   {
+    "p": "por",
+    "ini": 6.163,
+    "fim": 6.283
+   },
+   {
+    "p": "cento",
+    "ini": 6.251,
+    "fim": 6.543
+   },
+   {
+    "p": "da",
+    "ini": 6.568,
+    "fim": 6.668
+   },
+   {
+    "p": "placa.",
+    "ini": 6.711,
+    "fim": 7.011
+   },
+   {
+    "p": "Bochechar",
+    "ini": 7.711,
+    "fim": 8.308
+   },
+   {
+    "p": "não",
+    "ini": 8.333,
+    "fim": 8.538
+   },
+   {
+    "p": "basta:",
+    "ini": 8.598,
+    "fim": 8.981
+   },
+   {
+    "p": "é",
+    "ini": 9.313,
+    "fim": 9.343
+   },
+   {
+    "p": "preciso",
+    "ini": 9.396,
+    "fim": 10.006
+   },
+   {
+    "p": "esfregar.",
+    "ini": 10.031,
+    "fim": 10.621
+   }
+  ]
+ },
+ "C6": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "A escova esfrega a superfície, mas as cerdas não alcançam bem entre os dentes.",
+   "fala": "A escova esfrega a superfície, mas as cerdas não alcançam bem entre os dentes."
+  },
+  "dur": 5.5,
+  "palavras": [
+   {
+    "p": "A",
+    "ini": 0.16,
+    "fim": 0.19
+   },
+   {
+    "p": "escova",
+    "ini": 0.208,
+    "fim": 0.598
+   },
+   {
+    "p": "esfrega",
+    "ini": 0.623,
+    "fim": 1.147
+   },
+   {
+    "p": "a",
+    "ini": 1.188,
+    "fim": 1.218
+   },
+   {
+    "p": "superfície,",
+    "ini": 1.208,
+    "fim": 1.932
+   },
+   {
+    "p": "mas",
+    "ini": 2.22,
+    "fim": 2.398
+   },
+   {
+    "p": "as",
+    "ini": 2.445,
+    "fim": 2.543
+   },
+   {
+    "p": "cerdas",
+    "ini": 2.62,
+    "fim": 3.053
+   },
+   {
+    "p": "não",
+    "ini": 3.103,
+    "fim": 3.263
+   },
+   {
+    "p": "alcançam",
+    "ini": 3.308,
+    "fim": 3.86
+   },
+   {
+    "p": "bem",
+    "ini": 3.918,
+    "fim": 4.127
+   },
+   {
+    "p": "entre",
+    "ini": 4.152,
+    "fim": 4.368
+   },
+   {
+    "p": "os",
+    "ini": 4.393,
+    "fim": 4.485
+   },
+   {
+    "p": "dentes.",
+    "ini": 4.538,
+    "fim": 4.962
+   }
+  ]
+ },
+ "C7": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Então o fio dental vai atrás da placa nesse cantinho.",
+   "fala": "Então o fio dental vai atrás da placa nesse cantinho."
+  },
+  "dur": 6.5333,
+  "palavras": [
+   {
+    "p": "Então",
+    "ini": 0.16,
+    "fim": 0.62
+   },
+   {
+    "p": "o",
+    "ini": 0.645,
+    "fim": 0.675
+   },
+   {
+    "p": "fio",
+    "ini": 0.779,
+    "fim": 0.92
+   },
+   {
+    "p": "dental",
+    "ini": 0.945,
+    "fim": 1.396
+   },
+   {
+    "p": "vai",
+    "ini": 1.687,
+    "fim": 1.87
+   },
+   {
+    "p": "atrás",
+    "ini": 1.939,
+    "fim": 2.354
+   },
+   {
+    "p": "da",
+    "ini": 2.379,
+    "fim": 2.489
+   },
+   {
+    "p": "placa",
+    "ini": 2.584,
+    "fim": 3.379
+   },
+   {
+    "p": "nesse",
+    "ini": 3.409,
+    "fim": 3.674
+   },
+   {
+    "p": "cantinho.",
+    "ini": 3.72,
+    "fim": 4.276
+   }
+  ]
+ },
+ "C8": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "Aí o fio tirou férias, e todo o trabalho foi em vão.",
+   "fala": "Aí o fio tirou férias, e todo o trabalho foi em vão."
+  },
+  "dur": 6.3333,
+  "palavras": [
+   {
+    "p": "Aí",
+    "ini": 0.16,
+    "fim": 0.464
+   },
+   {
+    "p": "o",
+    "ini": 0.539,
+    "fim": 0.68
+   },
+   {
+    "p": "fio",
+    "ini": 0.789,
+    "fim": 0.955
+   },
+   {
+    "p": "tirou",
+    "ini": 1.005,
+    "fim": 1.284
+   },
+   {
+    "p": "férias,",
+    "ini": 1.385,
+    "fim": 1.859
+   },
+   {
+    "p": "e",
+    "ini": 2.429,
+    "fim": 2.459
+   },
+   {
+    "p": "todo",
+    "ini": 2.449,
+    "fim": 2.859
+   },
+   {
+    "p": "o",
+    "ini": 2.884,
+    "fim": 2.914
+   },
+   {
+    "p": "trabalho",
+    "ini": 2.96,
+    "fim": 3.524
+   },
+   {
+    "p": "foi",
+    "ini": 3.649,
+    "fim": 3.799
+   },
+   {
+    "p": "em",
+    "ini": 3.929,
+    "fim": 4.198
+   },
+   {
+    "p": "vão.",
+    "ini": 4.384,
+    "fim": 4.589
+   }
+  ]
+ },
+ "C9": {
+  "chave": {
+   "origem": "2026-12_placa_inquilina_CstacWqMhJQlnfLPxRG4.mp3",
+   "texto": "E o seu: trabalha ou está de férias?",
+   "fala": "E o seu: trabalha ou está de férias?"
+  },
+  "dur": 4.1,
+  "palavras": [
+   {
+    "p": "E",
+    "ini": 0.16,
+    "fim": 0.22
+   },
+   {
+    "p": "o",
+    "ini": 0.298,
+    "fim": 0.35
+   },
+   {
+    "p": "seu:",
+    "ini": 0.318,
+    "fim": 0.677
+   },
+   {
+    "p": "trabalha",
+    "ini": 0.96,
+    "fim": 1.607
+   },
+   {
+    "p": "ou",
+    "ini": 1.803,
+    "fim": 1.914
+   },
+   {
+    "p": "está",
+    "ini": 1.953,
+    "fim": 2.278
+   },
+   {
+    "p": "de",
+    "ini": 2.304,
+    "fim": 2.383
+   },
+   {
+    "p": "férias?",
+    "ini": 2.465,
+    "fim": 2.912
+   }
+  ]
+ }
+}

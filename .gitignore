@@ -1,0 +1,24 @@
+# chaves: nunca no git
+segredos/
+*.key
+.env*
+# desta máquina
+projeto/config.local.json
+ferramentas_externas/
+cache/
+temporarios/
+backups/
+.claude/settings.local.json
+__pycache__/
+*.pyc
+# pesados: vídeo, áudio e renders
+videos/*/renders/
+videos/*/final/
+videos/*/logs/*.log
+entregas/**/*.png
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+assets_compartilhados/anatomia/bodyparts3d/original/

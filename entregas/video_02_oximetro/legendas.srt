@@ -1,0 +1,92 @@
+1
+00:00:00,304 --> 00:00:01,684
+Nenhuma agulha.
+
+2
+00:00:01,704 --> 00:00:04,630
+Nenhuma gota. Como ele leu o seu sangue?
+
+3
+00:00:04,927 --> 00:00:09,633
+De um lado do dedo, duas luzes: uma
+vermelha e uma invisível.
+
+4
+00:00:09,875 --> 00:00:12,373
+Do outro, um sensor mede o que atravessou.
+
+5
+00:00:12,627 --> 00:00:13,992
+A pista é a cor.
+
+6
+00:00:14,312 --> 00:00:17,062
+Cheio de oxigênio, o sangue é vermelho
+vivo.
+
+7
+00:00:17,317 --> 00:00:20,878
+Com menos, ele escurece e engole mais luz
+vermelha.
+
+8
+00:00:21,027 --> 00:00:24,992
+Mas a pele, a veia e o resto do dedo
+também seguram luz.
+
+9
+00:00:25,012 --> 00:00:26,862
+Então ele procura o que pulsa.
+
+10
+00:00:27,410 --> 00:00:31,419
+A cada batida, chega mais sangue pela
+artéria e passa menos luz.
+
+11
+00:00:31,795 --> 00:00:33,449
+É essa piscada que ele lê.
+
+12
+00:00:33,593 --> 00:00:36,878
+Comparando as duas luzes, ele estima: 97.
+
+13
+00:00:37,213 --> 00:00:41,706
+De cada 100 vagas para oxigênio no sangue
+da artéria, 97 ocupadas.
+
+14
+00:00:41,860 --> 00:00:44,915
+Mas estimativa erra. Dedo frio pode
+atrapalhar.
+
+15
+00:00:44,935 --> 00:00:46,288
+E o tom da pele também.
+
+16
+00:00:46,527 --> 00:00:52,672
+Num hospital americano, com 92 a 96 na
+tela, o oxigênio real estava baixo em 12
+
+17
+00:00:52,692 --> 00:00:55,029
+de cada 100 medidas de pacientes negros.
+
+18
+00:00:55,202 --> 00:00:56,749
+Nos brancos, 4.
+
+19
+00:00:57,860 --> 00:00:59,226
+Ele não vê oxigênio.
+
+20
+00:00:59,490 --> 00:01:02,596
+Vê luz e cor, no ritmo do seu coração.
+
+21
+00:01:03,042 --> 00:01:05,736
+E você, já encarou esse número esperando
+ele mudar?

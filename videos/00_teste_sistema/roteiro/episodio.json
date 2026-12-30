@@ -1,0 +1,49 @@
+{
+ "titulo": "Teste do sistema (não publicar)",
+ "cenas": [
+  {
+   "id": "C1",
+   "texto": "Este é um teste do sistema.",
+   "sem_fato": true,
+   "destaques": {
+    "teste": "amarelo"
+   },
+   "titulos": [
+    [
+     "TESTE DO SISTEMA",
+     0,
+     1.6,
+     "amarelo"
+    ]
+   ],
+   "sons": [
+    [
+     "pop",
+     "@teste",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "C2",
+   "texto": "Agora, o coração aparece com voz e legenda.",
+   "sem_fato": true,
+   "destaques": {
+    "coração": "amarelo"
+   },
+   "sons": [
+    [
+     "whoosh",
+     0,
+     0.4
+    ],
+    [
+     "batida",
+     "@coração",
+     0.6
+    ]
+   ]
+  }
+ ],
+ "sem_convite": true
+}

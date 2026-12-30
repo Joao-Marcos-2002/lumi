@@ -1,0 +1,5 @@
+"""Escreve final/publicacao.md. d = titulos(3), textos(3), tags(3), aviso, fontes[(nome, url)], comentario"""
+from pathlib import Path
+def publica(P, tema, tit, txt, tags, aviso, fontes, com):
+    l = lambda n, x: f"| {n} | " + " | ".join(x) + " |\n"; (Path(P) / "final").mkdir(exist_ok=True)
+    (Path(P) / "final/publicacao.md").write_text(f"# Publicação: {tema}\n\n**Nada é publicado sem o seu OK.** Situação: prévia aguardando aprovação.\n\n| | Instagram Reels | TikTok | YouTube Shorts |\n|---|---|---|---|\n" + l("Título ou primeira linha", tit) + l("Texto", txt) + l("Hashtags", tags) + l("Rótulo de IA", ("Ativar", "Ativar", "Não exigido; avisar na descrição")) + f"\n**Aviso:** Animação didática. {aviso} Narração gerada por IA. Conteúdo educativo; não substitui avaliação profissional.\n\n**Fontes:**\n" + "".join(f"- {a}: {b}\n" for a, b in fontes) + f"\n**Créditos:** BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.\n\n**Comentário fixado:** {com}\n", encoding="utf-8")

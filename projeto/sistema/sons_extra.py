@@ -1,0 +1,15 @@
+"""Efeitos curtos que se repetem de um video para outro. from sons_extra import * (ja traz sons_base)."""
+from sons_base import *
+def igual(): return norm(soma(.9, (0, toque(523, .3, 8), 1), (.2, toque(523, .6, 6), 1), (.2, toque(784, .6, 6), .6)))
+def certo(): return norm(soma(.7, (0, toque(784, .3, 9), 1), (.12, toque(1047, .5, 7), 1)))
+def pop_(): return norm(soma(.4, (0, assobio(320, 980, .08), 1), (.09, toque(700, .15, 26), .6)))
+def halter(): return norm(soma(.8, (0, bum(.25), 1), (0, toque(520, .5, 9), .7), (.07, toque(1430, .4, 13), .4)))
+def sobe(): return norm(soma(1., *[(j * .08, toque(f, .4, 8), 1) for j, f in enumerate((392, 494, 587, 784, 988))]))
+def desce(): return norm(soma(1., *[(j * .1, toque(f, .4, 8), 1) for j, f in enumerate((988, 784, 659, 523))]))
+def tique(n=4, p=.16): return norm(soma(n * p + .3, *[(j * p, soma(.1, (0, toque((2100, 1500)[j % 2], .06, 60), 1), (0, chi(.02, 1500, 7000, 200), .5)), 1) for j in range(n)]))
+def passos(n=4, p=.17): return norm(soma(n * p + .3, *[(j * p, soma(.15, (0, bum(.07), 1), (0, chi(.04, 500, 3500, 90), .5)), 1 - .1 * (j % 2)) for j in range(n)]))
+def porta(): return norm(soma(.8, (0, pontas(chi(.35, 250, 1500, 4), .05, .1), .6), (.33, bum(.2), 1), (.34, toque(240, .2, 18), .4)))
+def dim(a=1319, b=1047): return norm(soma(1.5, (0, toque(a, 1.1, 3.6), 1), (0, toque(a * 2, .5, 8), .25), (.32, toque(b, 1.1, 3.2), 1), (.32, toque(b * 2, .5, 8), .25)))
+def corda(f, d, br=5.): u = tt(d); return pontas(norm(sum(np.sin(PI2 * f * h * u) * np.exp(-(br + 3 * h) * u) / h ** .8 for h in range(1, 7))), .003, min(.06, d / 3))
+def tecla(f, d): u = tt(d); return pontas(np.sin(PI2 * f * u + 1.3 * np.exp(-6 * u) * np.sin(PI2 * f * 2 * u)) * np.exp(-2.4 * u), .004, min(.08, d / 3))
+def marimba(f, d): u = tt(d); return pontas(np.sin(PI2 * f * u) * np.exp(-7 * u) + .35 * np.sin(PI2 * f * 3.93 * u) * np.exp(-22 * u), .002, min(.05, d / 3))
