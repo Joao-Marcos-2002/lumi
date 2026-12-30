@@ -3,3 +3,6 @@
 *.png binary
 *.ttf binary
 *.npz binary
+# listas que so crescem: em conflito, o Git mantem as linhas dos dois lados
+APRENDIZADOS.md merge=union
+preferencias/MEMORY.md merge=union

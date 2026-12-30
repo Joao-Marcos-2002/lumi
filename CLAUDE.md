@@ -25,3 +25,7 @@ Nunca publicar, ativar cobrança, trocar a voz nem apagar arquivos do usuário s
 ## Manter em dia
 
 Retorno do dono: gravar o princípio no `METODO_LUME.md` e, se for preferência, em `preferencias/` (um arquivo por assunto e uma linha no índice). A memória automática do agente não viaja com o repositório; `preferencias/`, sim.
+
+## Trocar aprendizados entre máquinas
+
+Ao começar: `bash sincronizar.sh baixar`. Mostra só o que é novo; ler isso basta, sem reler os documentos. Depois de um retorno do dono: criar um arquivo curto em `aprendizados/` (modelo em `aprendizados/LEIA.md`) e rodar `bash sincronizar.sh enviar "mensagem"`. Em conflito, nunca descartar um lado nem usar `--force`.

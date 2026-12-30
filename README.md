@@ -101,6 +101,14 @@ O GitHub não atualiza sozinho. Peça ao agente:
 - **antes de começar:** "Baixe as novidades do GitHub";
 - **depois de terminar:** "Envie as mudanças para o GitHub".
 
+Uma vez por máquina, dê um apelido a ela (sem nome de pessoa):
+
+```powershell
+git -C D:\LumeExplica config lume.maquina maquina2
+```
+
+O agente mostra só os aprendizados novos da outra máquina e junta os dois lados. Se houver conflito, nada se perde: ele segue `aprendizados/LEIA.md` e pergunta só o que for realmente oposto.
+
 Assim vão as regras novas, a pauta e os textos dos vídeos feitos. Os MP4 não vão: guarde-os em outro lugar.
 
 Para **baixar** não é preciso login enquanto o repositório for público. Para **enviar**, o Git abre uma janela de login do GitHub na primeira vez, e a conta precisa ter permissão no repositório.
